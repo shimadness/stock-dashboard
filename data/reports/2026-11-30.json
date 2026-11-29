@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "kind": "week_ahead",
+  "headline": "今週の注目：Huang氏が12/1〜3に議会で輸出規制を聴取される　12/1のMarvell・Okta・MongoDB決算とAWS re:Invent、12/4の雇用統計がAI株の戻りを試す",
+  "market_summary": "先週はHuang氏のCEO復帰と感謝祭明けの買い戻しでS&P 500が週間で上昇し、11月に大きく売られたAI関連株が戻りを試す形で12月最初の週を迎える。今週は11/30〜12/4のAWS re:InventとNVIDIAのGTC Washingtonが同時に開かれ、12/1引け後にMarvell・Okta・MongoDB、12/2引け後にSalesforce・Snowflake、12/3引け後にSentinelOneが決算を発表する。マクロでは12/1のJOLTS、12/2のADP、12/4の11月雇用統計が12/8〜9のFOMC前の最後の雇用データとなり、利上げがほぼ織り込まれた中で賃金の伸びが確認される。core 3社では、NVIDIAは12/1〜2の下院3委員会の非公開聴取と12/3の上院銀行委員会の公開公聴会で輸出規制の順守を問われ、AkamaiとCloudflareは次の決算が2月で個別の予定が無く、Okta決算とセキュリティ株の地合いに連れる週となる。",
+  "movers": [
+    {"ticker": "NVDA", "direction": "up", "comment": "11/23の復帰による急騰後は上値が重い。12/1にHuang氏、12/2に法務責任者が下院3委員会の非公開聴取を受け、12/3の上院銀行委員会の公開公聴会ではHuang氏が唯一の証人として出荷後のチップ追跡と中国への流出防止を問われる。議会では出荷追跡を義務づける超党派法案も審議されており、公聴会の内容が中国向け販売の余地を左右するとFortuneは伝えた。"},
+    {"ticker": "MRVL", "direction": "up", "comment": "12/1引け後に8-10月期決算を発表する。11月に大きく売られた後の決算で、データセンター向けカスタムAIチップと光接続の受注見通しが、同時期のAWS re:Inventで示される自社チップ方針と合わせて評価される。"},
+    {"ticker": "OKTA", "direction": "up", "comment": "12/1引け後に決算を発表する。CrowdStrikeのZscaler買収で業界再編が意識される中、ID管理の単独企業として純新規の顧客獲得と通期見通しが示される。"},
+    {"ticker": "MDB", "direction": "up", "comment": "12/1引け後に決算を発表する。半導体から逃げた資金の受け皿として業務ソフト株が買われた流れを、AI用途のデータベース需要の数字で裏付けられるかが試される。"},
+    {"ticker": "CRM", "direction": "up", "comment": "12/2引け後に決算を発表する。AIによる業務ソフト代替の懸念で売られた分を先週戻しており、AIエージェント製品の課金と通期見通しが業務ソフト株全体の方向を決める。"},
+    {"ticker": "SNOW", "direction": "up", "comment": "12/2に決算を発表する。AI向けのデータ処理需要が消費型の売上に表れているかが、同日のSalesforceと並ぶ業務ソフトの試金石となる。"},
+    {"ticker": "AMZN", "direction": "up", "comment": "11/30〜12/4のAWS re:Inventで、12/1のGarman CEOの基調講演と12/2のデータ・AIの基調講演が予定される。自社AIチップとAI基盤への投資方針は、NVIDIAと接続チップ各社の受注見通しにも波及する。"},
+    {"ticker": "DELL", "direction": "down", "comment": "11/24の決算で受注の強さは示したが、メモリー費用の高止まりで次の四半期の利益率低下を示しており、12/1に保有期間を終える短期弱気の判定が出る。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "12/1のOkta、12/3のSentinelOneの決算が業界の材料となる。CrowdStrikeのZscaler買収で再編が意識される中、単独のセキュリティ企業の受注と見通しが買収の思惑を支えるかが焦点で、Akamai・Cloudflare・Fastlyは個別の予定が無い。"},
+    {"sector": "semi", "note": "12/1のMarvell決算と、12/1〜3のNVIDIAの議会聴取が業界の方向を決める。出荷後のチップ追跡を義務づける法案が前進すれば、中国・東南アジア向けの販売を抱える半導体全体の重しになる。"},
+    {"sector": "saas", "note": "12/1のMongoDB、12/2のSalesforce・Snowflakeと決算が続き、先週の業務ソフト株の戻りが業績で裏付けられるかが試される。"},
+    {"sector": "hyper", "note": "AWS re:Inventで示される自社AIチップとAI基盤への投資方針が、AI設備投資の継続性を見る材料となる。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "11/5の決算以降、個別の材料は報じられていない。次の決算は2月で、今週はセキュリティ株と相場全体の動きに連れる。", "source": ""},
+    {"ticker": "NET", "note": "11/27の上げは企業向けソフト株全体の上昇に連れたもので、個別の発表は無かったとTradingKeyは伝えた。次の決算は2月の予定。", "source": "https://www.tradingkey.com/news/market-movers/262325919-market-movers-net-20261127"},
+    {"ticker": "OKTA", "note": "12/1引け後に決算を発表する予定で、業界再編の中で単独のID管理企業としての成長が試される。", "source": "https://www.tradingkey.com/analysis/stocks/us-stocks/262326656-week-ahead-jensen-huang-congress-nvidia-gtc-aws-us-nonfarm-tradingkey"}
+  ],
+  "suggestions": [
+    {"name": "Argan", "ticker": "AGX", "sector": "power", "reason": "今週引け後に決算を控えるガス火力発電所の建設会社。Constellation Energyなど電力株の戻りが鈍い中、データセンター向け電源の建設受注残が積み上がっているかを確かめる対象になる。"},
+    {"name": "Asana", "ticker": "ASAN", "sector": "saas", "reason": "12/1引け後に決算を控える業務管理ソフトの会社。業務ソフト株が先週の受け皿となった中、AIエージェント機能が小型ソフト企業の成長を押し上げているかを、同日のMongoDB・Okta、翌日のSalesforceと比べて見る材料になる。"}
+  ],
+  "watch_next": [
+    "12/1〜3のNVIDIAの下院聴取と上院銀行委員会の公開公聴会で、出荷追跡義務法案と中国向け販売の扱いがどう示されるか",
+    "12/1引け後のMarvell・Okta・MongoDB、12/2のSalesforce・Snowflakeの決算で、AI向け受注と通期見通しが11月の急落後の戻りを支えるか",
+    "12/1のAWS re:Invent基調講演で示される自社AIチップとAI基盤への投資方針",
+    "12/4の11月雇用統計の賃金の伸びと、12/8〜9のFOMCでの利上げ幅"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}

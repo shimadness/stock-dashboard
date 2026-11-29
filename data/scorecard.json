@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:02:42+09:00",
+ "updated": "2026-11-30T07:02:26+09:00",
  "rule": {
   "hit_pct": 1.0,
   "benchmark": "watchlist equal-weight",
@@ -20,7 +20,7 @@
   "avg_signed_ret": -14.97,
   "avg_excess": -8.59,
   "beat_bench_rate": 11.1,
-  "open": 6,
+  "open": 7,
   "by_stance": {
    "bull": {
     "closed": 6,
@@ -432,6 +432,15 @@
    "avg_excess": -8.59,
    "beat_bench_rate": 11.1,
    "open": 6
+  },
+  {
+   "date": "2026-11-30",
+   "closed": 9,
+   "hit_rate": 22.2,
+   "strict_hit_rate": 22.2,
+   "avg_excess": -8.59,
+   "beat_bench_rate": 11.1,
+   "open": 7
   }
  ]
 }
