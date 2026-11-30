@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-01",
+  "kind": "daily",
+  "headline": "AI株が月末に反発し半導体指数は大幅高、セキュリティ株は「AIがRSA暗号を破った」との未確認の噂で急騰しCloudflareが業界首位　S&P 500は11月を月間で大きく下げて終える",
+  "market_summary": "11/30の米国市場はAI関連株の買い戻しでナスダックが上げ、フィラデルフィア半導体指数も大きく上げたが、S&P 500とナスダックの11月は2008年以来の悪い11月となったとMotley Foolは伝えた。10年債利回りは高止まりし、12/9のFOMCでの0.25%利上げは織り込まれたまま、12/4の11月雇用統計待ちの地合いが続く。業界別では、メモリー・ストレージ、AIクラウド、セキュリティの上げが目立ち、Bloom Energyはデータセンター向け燃料電池の大型契約で急騰した一方、業務ソフトはAnthropicのCEOが外部ソフトの多くを内製に置き換えると述べたと伝わり売られた。core 3社では、Cloudflareは暗号解読の噂で買われたセキュリティ株の中で最も上げ、Akamaiも連れ高、NVIDIAは朝方の下げを戻して小幅高で引け、12/1からのHuang氏の議会聴取を控える。同日のアジアでは、韓国政府の株価安定基金の設立でKOSPIが急伸してSK hynix・Samsungが大きく上げ、東京も半導体装置と電線株が買われた。",
+  "movers": [
+    {"ticker": "NET", "direction": "up", "comment": "AI研究所がRSA暗号を破ったという未確認の噂でセキュリティ株が一斉に買われ、Cloudflareが業界で最も上げた。会社自身の発表は無い。"},
+    {"ticker": "PANW", "direction": "up", "comment": "会社のニュースは無く、暗号解読の噂でセキュリティ株全体に買いが入った。11/18の決算後で予想PERは過去5年平均を大きく上回るとYahoo Financeは指摘した。"},
+    {"ticker": "BE", "direction": "up", "comment": "Quanta Computerの米国子会社と、カリフォルニア・テネシーのデータセンター向けに燃料電池マイクログリッドの供給契約を結んだ。6月高値から半値近くまで売られていた分の買い戻しも加わった。"},
+    {"ticker": "GOOGL", "direction": "up", "comment": "AIを使った検索の改良計画が材料視され、AI株の反発を主導した。"},
+    {"ticker": "000660.KS", "direction": "up", "comment": "韓国政府が株価安定基金を設けると伝わり、外国人の大口買いでKOSPIが急伸した。前週末の米国半導体株の反発も追い風となった。"},
+    {"ticker": "WDC", "direction": "up", "comment": "Micron・Seagateとともにメモリー・ストレージ株の買い戻しを主導した。"},
+    {"ticker": "ADBE", "direction": "down", "comment": "AnthropicのCEOが外部ソフトの多くを自社製に置き換えると述べたと伝わり、Salesforce・ServiceNow・Workdayとともに業務ソフト株が売られた。"},
+    {"ticker": "NVDA", "direction": "up", "comment": "朝方の下げを戻して小幅高で引けた。Morgan Stanleyが半導体の最上位推奨をNVIDIAからBroadcomに入れ替え、上値を抑えた。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "AIが一般的な暗号を破れるという未確認の噂でセキュリティ株が総じて急騰した。個別企業の発表を伴わない上げで、噂の真偽が確認されるまで値動きは荒い。"},
+    {"sector": "semi", "note": "半導体指数が大きく上げ、メモリーとBroadcomが主導した。韓国の安定基金でSK hynix・Samsungも急伸した一方、NVIDIAは議会聴取を前に伸び悩んだ。"},
+    {"sector": "saas", "note": "AnthropicのCEOが外部ソフトの内製化方針を示したと伝わり、業務ソフトが売られた。データ基盤のSnowflake・MongoDBは12/1〜2の決算を控えて上げた。"},
+    {"sector": "power", "note": "Bloom Energyの大型契約とAIインフラ株の買い戻しで電力・重電が上げた。東京では前週に売られたフジクラなど電線株が反発した。"},
+    {"sector": "space", "note": "宇宙株も総じて上げたが、Intuitive Machinesなど個別銘柄の材料は確認できていない。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "11/30はセキュリティ株の一斉高に連れて上げた。個別の材料は報じられていない。", "source": ""},
+    {"ticker": "NET", "note": "11/30はAI研究所がRSA暗号を破ったという未確認の噂でセキュリティ株が買われ、Cloudflareも会社発表なしに大きく上げた。どの研究所も解読を公表しておらず、噂の真偽が今後の焦点。", "source": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-soars-10-ai-160219595.html"},
+    {"ticker": "PANW", "note": "11/30は会社のニュースが無いまま、暗号解読の噂によるセキュリティ株高をけん引した。", "source": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-soars-10-ai-160219595.html"},
+    {"ticker": "ZS", "note": "11/30は暗号解読の噂でセキュリティ株とともに上げた。株価はCrowdStrikeとの株式交換比率を通じてCrowdStrike株にも連動する。", "source": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-soars-10-ai-160219595.html"},
+    {"ticker": "CRWD", "note": "11/30は暗号解読の噂によるセキュリティ株高で上げた。個別の発表は無い。", "source": "https://mlq.ai/news/palo-alto-jumps-11-as-cyber-stocks-rally-on-ai-code-breaking-talk/"},
+    {"ticker": "OKTA", "note": "11/30はAIの高度化がセキュリティ支出を押し上げるとの見方でセキュリティ株とともに上げた。12/1引け後に決算を発表する。", "source": "https://www.tradingview.com/news/stockstory:4ec1ac967094b:0-cloudflare-rubrik-okta-tenable-and-a10-networks-stocks-trade-up-what-you-need-to-know/"},
+    {"ticker": "FSLY", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "FTNT", "note": "個別の材料は報じられていない", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Rubrik", "ticker": "RBRK", "sector": "edge", "reason": "11/30の暗号解読の噂によるセキュリティ株高でCloudflare・Oktaと並んで買われたデータ保護・復旧の会社。暗号への脅威が現実味を帯びた場合にバックアップと復旧の需要がどう評価されるかを見る対象になる。"},
+    {"name": "Quanta Computer（廣達電腦）", "ticker": "2382.TW", "sector": "dcinfra", "reason": "11/30にBloom Energyとデータセンター向け燃料電池の供給契約を結んだAIサーバーの受託製造大手。電力を自前で確保してサーバー供給を進める動きが、受注と採算にどう表れるかを確認できる。"}
+  ],
+  "watch_next": [
+    "12/1〜3のNVIDIAの下院聴取と上院銀行委員会の公開公聴会で、輸出規制の順守とチップ追跡がどう問われるか",
+    "12/1引け後のOkta・Marvell・MongoDB、12/2のSalesforce・Snowflakeの決算で、AI向け受注とソフト内製化への懸念にどう答えるか",
+    "AIによる暗号解読の噂が公式に否定・確認されるかと、急騰したセキュリティ株の上げが維持されるか",
+    "12/1のISM製造業景況指数・JOLTS、12/4の11月雇用統計と、12/9のFOMCでの利上げ幅"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
