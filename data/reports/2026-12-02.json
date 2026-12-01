@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "kind": "daily",
+  "headline": "AIインフラ株が続伸しArista・Vertiv・Dellが大幅高、NVIDIAは政府出資検討の報道で上げる　Oktaは見通しが弱く引け後に急落",
+  "market_summary": "12/1の米国市場は主要3指数が上げ、前日に続くAI株の買い戻しでナスダックが主導した。10年債利回りは5%を上回って引け、JOLTSとISM製造業景況指数を受けて12/9のFOMCでの利上げ観測が続き、原油はホルムズ海峡での船舶攻撃で大きく上げた。業界別ではサーバー・ネットワーク・電源のデータセンター機器が軒並み大きく上げ、Bloom EnergyはSpaceXが燃料電池を採用するとの未確認の報道で急騰した一方、セキュリティはRubrikとOktaの弱い見通しで売られ、Microsoftも下げた。core 3社では、NVIDIAはHuang氏の下院非公開聴取と同じ日にトランプ政権が政府出資を真剣に検討しているとの報道で上げ、Akamaiは前日の上げを保ち、Cloudflareは横ばいで終えた。",
+  "movers": [
+    {"ticker": "BE", "direction": "up", "comment": "SpaceXがテキサスのスーパーコンピューター拠点で同社の燃料電池を使うとBloombergが報じ、前日のQuanta子会社との契約に続いて買われた。両社とも受注を確認していない。"},
+    {"ticker": "AMD", "direction": "up", "comment": "AI半導体の買い戻しの中で上げ、引け後の決算発表を控えて買いが先行した。"},
+    {"ticker": "VRT", "direction": "up", "comment": "データセンター建設関連の買い戻しでCorningなどとともに上げた。会社固有の発表は確認できていない。"},
+    {"ticker": "DELL", "direction": "up", "comment": "AIサーバーの受注が積み上がっているとの見方で買われたとTradingKeyは伝えた。11/24の決算での通期見通し引き上げも下支えになっている。"},
+    {"ticker": "NVDA", "direction": "up", "comment": "トランプ政権が政府出資を真剣に検討しているとSemaforが報じ、Huang氏の下院での非公開聴取の最中に上げた。規模・時期は示されておらず、会社への打診もまだとされる。"},
+    {"ticker": "MRVL", "direction": "up", "comment": "引け後の決算を控えて買われたが、決算は市場予想を上回ったものの時間外では小幅に売られた。"},
+    {"ticker": "OKTA", "direction": "down", "comment": "同業Rubrikが弱い見通しで急落したことにつれて下げ、引け後の決算では8-10月期は予想を上回ったが11-1月期の利益見通しが市場予想に届かず時間外でさらに大きく下げた。"},
+    {"ticker": "MSFT", "direction": "down", "comment": "AI株が総じて上げる中で逆行安となった。個別の材料は報じられていない。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "前日の暗号解読の噂による急騰の後、Rubrikの弱い見通しとOktaの決算前の売りでセキュリティ株は総じて伸び悩んだ。Anthropicの発表はポスト量子暗号の標準に関するもので現在の暗号に実害は無いと同社が説明しており、RSA解読の噂を裏づける公表は出ていない。"},
+    {"sector": "dcinfra", "note": "Arista・Vertiv・Dell・Super Microなどサーバー・ネットワーク・電源がそろって大きく上げた。11月に大きく売られた分の買い戻しで、個別の新材料は限られる。"},
+    {"sector": "semi", "note": "AMD・Marvell・Micronが上げ、NVIDIAも政府出資の報道で続伸した。Credo Technologyは引け後の決算を前に逆行安となった。"},
+    {"sector": "saas", "note": "Datadog・Palantirが大きく上げた一方、Workday・Adobeは前日の内製化懸念を引きずって下げた。MongoDBは予想を上回る決算でも時間外で売られ、12/2のSalesforce・Snowflake決算が業務ソフトの地合いを左右する。"},
+    {"sector": "power", "note": "Bloom Energyの急騰に加え、Constellation Energyなど電力株もデータセンター需要の買い戻しで上げた。"},
+    {"sector": "hyper", "note": "Nebius・CoreWeaveのAIクラウドが大きく反発した一方、Microsoftは逆行安となった。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/1は前日のセキュリティ株高の流れを保って上げた。個別の材料は報じられていない。", "source": ""},
+    {"ticker": "NET", "note": "小動き", "source": ""},
+    {"ticker": "OKTA", "note": "12/1はRubrikの弱い見通しによる同業株安で下げ、引け後の8-10月期決算は予想を上回ったものの11-1月期の利益見通しが市場予想を下回り時間外で急落した。", "source": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"}
+  ],
+  "suggestions": [
+    {"name": "Corning", "ticker": "GLW", "sector": "dcinfra", "reason": "12/1にデータセンター建設関連の買い戻しでVertivと並んで大きく上げた光ファイバー大手。AI向けの光接続需要が11月の急落後にどこまで受注として戻るかを、フジクラ・Lumentumと比べて確認できる。"},
+    {"name": "Cerebras Systems", "ticker": "CBRS", "sector": "semi", "reason": "12/1にNVIDIAとの複数年のAI推論提携を発表して急騰した。GPU以外の推論専用チップがNVIDIAの陣営に取り込まれる動きとして、推論需要の取り合いがどう決着するかを見る対象になる。"}
+  ],
+  "watch_next": [
+    "12/2〜3のHuang氏の下院聴取の続きと上院銀行委員会の公開公聴会、政府出資検討の続報",
+    "12/2引け後のSalesforce・Snowflake決算で、AIによるソフト内製化の懸念にどう答えるか。Okta・MongoDBの時間外下落が12/2の通常取引でどこまで広がるか",
+    "AMD・Marvellの決算に対する12/2の株価の反応と、AIインフラ株の買い戻しが3日続くか",
+    "12/4の11月雇用統計と、10年債利回りが5%台にとどまる中での12/9のFOMCの利上げ幅"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
