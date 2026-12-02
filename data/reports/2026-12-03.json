@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "kind": "daily",
+  "headline": "AI半導体が反落、MongoDBは決算で急落しAstera LabsはMarvell CEOの「UALink専用スイッチの市場は無い」発言で急落　Salesforceは引け後に見通し未達で売られSnowflakeは上げる",
+  "market_summary": "12/2の米国市場は、前日まで続いたAIインフラ株の買い戻しが止まり、半導体と製造装置が広く下げた。業界別では、MongoDBの決算後の急落とAstera Labsの急落が目立った一方、電力株とセキュリティ株は上げ、東京では三菱重工業・日立製作所が上げた。引け後はSalesforceが10-12月期の見通し未達で時間外に大きく下げ、Snowflakeは通期の製品売上見通しを引き上げて上げた。core 3社では、NVIDIAは議員らがHuang氏が一部のチップの中国への流出を認めたと述べたとの報道で下げ、Akamaiは前日の上げを一部戻し、Cloudflareは小動きだった。",
+  "movers": [
+    {"ticker": "MDB", "direction": "down", "comment": "12/1引け後の8-10月期決算は売上・利益とも予想を上回ったが、粗利率がわずかに予想を下回り時間外で売られ、12/2の通常取引で下げが広がった。"},
+    {"ticker": "ALAB", "direction": "down", "comment": "MarvellのCEOが決算説明でUALink専用スイッチの市場はもう無いと述べ、TD Cowenがこれを取り上げたことで、UALinkスイッチを成長の柱とする同社が売られた。"},
+    {"ticker": "NVDA", "direction": "down", "comment": "下院の非公開聴取の後、議員らがHuang氏が一部のチップの中国への流出を認めたと述べたとCNBCは伝えた。前日の政府出資検討の報道による上げを打ち消した。"},
+    {"ticker": "AMAT", "direction": "down", "comment": "Lam Researchとともに製造装置株が下げた。個別の材料は報じられていない。"},
+    {"ticker": "WDC", "direction": "down", "comment": "前週からの大きな戻りの後、SanDiskとともにストレージ・メモリー株が下げた。個別の材料は報じられていない。"},
+    {"ticker": "CRM", "direction": "down", "comment": "通常取引では小幅安だったが、引け後に示した11-1月期の売上・利益見通しが市場予想に届かず、時間外で大きく下げた。"},
+    {"ticker": "SNOW", "direction": "up", "comment": "通常取引は横ばいだったが、引け後の決算で通期の製品売上見通しを引き上げ、調整後利益は予想に届かなかったものの時間外で上げた。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "Zscaler・CrowdStrike・Palo Altoなどセキュリティ株は上げ、前日引け後に見通し未達で急落したOktaも朝方の下げから戻して上げて終えた。CDNのAkamai・Fastlyは小幅に下げた。"},
+    {"sector": "semi", "note": "NVIDIAの中国流出をめぐる報道とAstera Labsの急落で、AI半導体は前日までの買い戻しから反落した。Marvellは決算後に朝方売られたが横ばいで終え、韓国のSK hynix・Samsungは上げた。"},
+    {"sector": "equip", "note": "Applied Materials・Lam Researchが下げ、半導体株安に連れた。東京エレクトロンは12/2の東京市場で上げており、米国の下げを3日の東京でどこまで受けるかが焦点になる。"},
+    {"sector": "saas", "note": "MongoDBの急落で業務ソフトは下げた。引け後はSalesforceが見通し未達で売られSnowflakeが見通し引き上げで買われ、AIによる内製化懸念への答えが会社ごとに分かれた。"},
+    {"sector": "power", "note": "Constellation Energy・Vistra・GE Vernovaの米電力株と、三菱重工業・日立製作所が上げた。フジクラは前週からの戻りの後に下げた。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/2は前日の上げを一部戻して下げた。個別の材料は報じられていない。", "source": ""},
+    {"ticker": "NET", "note": "小動き", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "C3.ai", "ticker": "AI", "sector": "saas", "reason": "12/2に示した次の四半期の売上見通しが市場予想を下回り急落した。Salesforceの見通し未達と同じ日で、企業向けAIアプリの売上がどこまで立ち上がっているかを、Palantirの好調と比べて確かめる材料になる。"},
+    {"name": "Box", "ticker": "BOX", "sector": "saas", "reason": "12/2に8-10月期が予想を上回り通期見通しを引き上げて上げた。AIによる業務ソフトの内製化懸念が強い中で見通しを上げた中堅ソフト会社として、MongoDB・Salesforceとの差がどこから来るかを見る対象になる。"}
+  ],
+  "watch_next": [
+    "12/3の上院銀行委員会の公開公聴会と、NVIDIAのチップ流出をめぐる議員発言の続報、政府出資検討の行方",
+    "Salesforce・Snowflakeの決算に対する12/3の通常取引の反応と、業務ソフト全体への波及",
+    "12/4の11月雇用統計と12/9のFOMC、同日引け後のBroadcom決算でAIの内部接続（EthernetかUALinkか）にどう触れるか",
+    "12/1引け後のCrowdStrike決算の内容と、セキュリティ株の上げが続くか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
