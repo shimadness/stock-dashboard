@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "kind": "daily",
+  "headline": "NSAの耐量子暗号への移行要請と大手8社の共同声明でセキュリティ株が急騰、Cloudflare・Palo Altoは高値更新　Salesforceは見通し未達で急落、NVIDIAはHuang氏の上院公聴会で小幅安",
+  "market_summary": "12/3の米国市場はダウが下げ、Salesforceの急落が指数の重しになった。前日にNSAなどがAIの進歩を受けて耐量子暗号への移行を急ぐよう求め、Amazon・Apple・Google・Microsoft・Cloudflareなど8社がこれを支持する共同声明を出したことで、セキュリティ株が業界ぐるみで急騰し、ビットコインと暗号資産関連株は売られた。半導体はGoldman SachsのMicron格上げとSanDisk CEOの強気発言でメモリーが買われ、AMDも上げた一方、業務ソフトはSalesforceの見通し未達で広く下げた。core 3社では、NVIDIAはHuang氏が上院銀行委員会で中国へのチップ流出の一例を認め小幅安、Cloudflareは共同声明の署名企業として買われ52週高値を更新し、Akamaiもセキュリティ株全体の上げに連れて上げた。",
+  "movers": [
+    {"ticker": "NET", "direction": "up", "comment": "NSAの耐量子暗号への移行要請を支持する共同声明に署名し、CEOのPrince氏が「軽視するな」と発信したことで、暗号の切り替え需要の受け皿として買われた。"},
+    {"ticker": "PANW", "direction": "up", "comment": "AIによる暗号解読への警戒でセキュリティ株が一斉に買われ、上場来高値を付けた。決算など個別の材料ではなく業界全体の買いによる。"},
+    {"ticker": "CRWD", "direction": "up", "comment": "セキュリティ株の一斉高に加え、CEOが攻撃の半数近くがAIを使ったものだと述べ脅威環境の悪化を強調した。10月の最高値に迫った。"},
+    {"ticker": "SNDK", "direction": "up", "comment": "UBSの会議でCEOがNAND現物価格の下落を重く見過ぎだと反論し、大手クラウドとの長期契約で来期生産の約半分が埋まっていると述べた。GoldmanのMicron格上げもメモリー株を押し上げた。"},
+    {"ticker": "AMD", "direction": "up", "comment": "12/1のUBSの会議でCFOが2027年に80%超の増収を見込むと述べたことが引き続き材料になり、議会の追及を受けるNVIDIAの代わりにAI半導体を買う動きが出たと報じられた。"},
+    {"ticker": "NBIS", "direction": "up", "comment": "Rosenblattが買い推奨を維持し、11月に大きく売られた後の買い戻しが入った。地合いが弱い中での上げだった。"},
+    {"ticker": "CRM", "direction": "down", "comment": "12/2引け後に示した11-1月期の売上・利益見通しが市場予想に届かず、通常取引でも大きく売られダウの下げの主因になった。"},
+    {"ticker": "SNOW", "direction": "up", "comment": "通期の製品売上見通しを引き上げて朝方は買われたが、引けにかけて売られ下げて終えた。Salesforceの急落で業務ソフト全体に売りが広がった。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "NSA・CISAなどがAIの進歩を受けて耐量子暗号への早期移行を求め、大手8社が支持したことで、業界全銘柄が大きく上げた。当局は差し迫った脅威ではないとしており、切り替え需要が実際の受注に表れるかが次の焦点になる。"},
+    {"sector": "semi", "note": "GoldmanのMicron格上げとSanDiskのCEO発言でメモリーが買われ、AMD・Marvell・Astera Labsも上げた。NVIDIAは上院公聴会で調査の拡大が示され、半導体の中で出遅れた。"},
+    {"sector": "saas", "note": "Salesforceの見通し未達がC3.ai・UiPathの見通し未達と重なり、MongoDB・ServiceNow・Workdayなど業務ソフトが広く下げた。AIによる内製化懸念への答えは会社ごとに分かれたままだ。"},
+    {"sector": "power", "note": "12/3の東京市場でフジクラが大きく上げ、日立製作所・三菱重工業も続伸した。個別の材料は報じられていない。"},
+    {"sector": "apps", "note": "ソフトバンクグループが12/3の東京市場で大きく上げた。個別の材料は報じられていない。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/3はセキュリティ株全体の上げに連れて上げた。共同声明の署名企業には入っておらず、個別の材料は報じられていない。", "source": ""},
+    {"ticker": "NET", "note": "12/3に、NSAの耐量子暗号への移行要請を支持する大手8社の共同声明に署名企業として加わり、朝方から買われた。", "source": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html"},
+    {"ticker": "PANW", "note": "12/3、AIによる暗号解読への警戒でセキュリティ株が一斉に買われ、上場来高値を付けた。", "source": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"},
+    {"ticker": "CRWD", "note": "12/3、セキュリティ株の一斉高に加え、CEOがAIを使った攻撃の増加を強調した。", "source": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"},
+    {"ticker": "ZS", "note": "12/3、政府のAIと暗号をめぐる警告でセキュリティ株とともに買われた。", "source": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"},
+    {"ticker": "OKTA", "note": "12/3、政府の警告でセキュリティ株とともに買われ、決算後の急落を取り戻して52週高値を付けた。", "source": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"},
+    {"ticker": "FTNT", "note": "12/3、政府の警告でセキュリティ株とともに買われた。", "source": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"},
+    {"ticker": "FSLY", "note": "12/3はセキュリティ株全体の上げに連れて上げた。個別の材料は報じられていない。", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "F5", "ticker": "FFIV", "sector": "edge", "reason": "12/3に耐量子暗号への移行要請を受けてセキュリティ株で最も大きく上げた銘柄の一つ。暗号通信の終端を担う機器・ソフトを持ち、切り替え需要がCDNのAkamai・Cloudflareと比べてどこに先に表れるかを見る対象になる。"},
+    {"name": "SentinelOne", "ticker": "S", "sector": "edge", "reason": "12/2引け後の8-10月期決算が予想を上回り、12/3は政府の警告によるセキュリティ株高にも乗った。CrowdStrike・Palo Altoとの競争の中で、決算という裏づけがある数少ない上げとして比べる価値がある。"},
+    {"name": "Rambus", "ticker": "RMBS", "sector": "semi", "reason": "12/3に耐量子暗号のIPを持つ半導体会社として買われた。暗号の切り替えがソフトだけでなくチップ設計にも及ぶかを測る銘柄になる。"}
+  ],
+  "watch_next": [
+    "12/4の11月雇用統計の賃金の伸びと、12/9のFOMCでの利上げ幅",
+    "12/9引け後のBroadcom決算で、AIの内部接続（EthernetかUALinkか）と受注にどう触れるか",
+    "耐量子暗号への移行要請を受けたセキュリティ株の上げが続くか、各社が具体的な製品・受注を示すか",
+    "12/17のLutnick商務長官の上院聴取と、NVIDIAの取締役会への召喚状の可能性"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
