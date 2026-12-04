@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-05",
+  "kind": "daily",
+  "headline": "NVIDIAの10-Q提出遅延報道とOpenAIの売上未達報道でAI株が総崩れ、ナスダックは大幅安　雇用統計は予想外の減少　セキュリティ株は耐量子暗号を理由にFortinet・Akamaiが格上げされ逆行高",
+  "market_summary": "12/4の米国市場はナスダックが大きく下げ、S&P 500も続落した。下げは時価総額の大きいAI関連に集中し、S&P 500の過半の銘柄は上げており、資金は生活必需品株へ移った。11月の雇用統計は雇用者数が予想に反して減り、利回りは低下したが、来週のFOMCでの利上げ観測は残ったと報じられている。AI株は、NVIDIAが金曜期限の四半期報告書（10-Q）を提出しないとのSemaforの報道と、OpenAIの11月末の年換算売上が社内目標を下回ったとのWSJの報道が重なり、半導体・AIクラウド・電力まで広く売られた。core 3社では、NVIDIAが報告書の提出遅延で急落した一方、AkamaiはHSBCの格上げで大きく上げ、Cloudflareもセキュリティ株の買いが続き上げた。",
+  "movers": [
+    {"ticker": "NVDA", "direction": "down", "comment": "決算日に報告書を出すのが通例の同社が、金曜期限の10-Qを再び提出しないとSemaforが報じ、SEC調査を巡る会計への懸念が再燃した。"},
+    {"ticker": "ORCL", "direction": "down", "comment": "OpenAIの売上が社内目標を下回ったとのWSJ報道で、OpenAI向けの大型契約に依存する同社が売られ、2023年5月以来の安値を付けた。5年物CDSは過去最高水準に上がったとCNBCは報じた。"},
+    {"ticker": "CRWV", "direction": "down", "comment": "OpenAIの売上未達報道を受け、OpenAIを大口顧客とするAIクラウドとして売られた。"},
+    {"ticker": "NBIS", "direction": "down", "comment": "OpenAIの売上未達報道でAIクラウド全体が売られ、同社も連れ安した。"},
+    {"ticker": "ARM", "direction": "down", "comment": "OpenAIの売上未達報道でAI半導体が広く売られ、同社は下げが大きかった銘柄の一つになった。"},
+    {"ticker": "AKAM", "direction": "up", "comment": "HSBCが買いに格上げし目標株価を大幅に引き上げた。AIの数学的な進歩で従来の暗号が破られる可能性が高まったとし、耐量子暗号への切り替え需要を理由に挙げた。"},
+    {"ticker": "FTNT", "direction": "up", "comment": "Scotiabankが格上げし、AIの進歩で耐量子暗号の需要が前倒しされ、処理能力の高いファイアウォールへの買い替えが進むとした。BTIGも目標株価を上げた。"},
+    {"ticker": "GEV", "direction": "down", "comment": "Rothschild & Co. Redburnが中立に格下げし、2030年代までガスタービンの供給過剰が続くと指摘した。AI株安も重なった。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "12/2のNSAの耐量子暗号への移行要請を受けた買いが続き、12/4はFortinetとAkamaiに格上げが出てAI株安の中で逆行高した。TD Cowenは複数年の更新サイクルで一度きりの支出増ではないとしており、格上げが受注の数字で裏づけられるかが次の焦点になる。"},
+    {"sector": "semi", "note": "NVIDIAの報告書提出遅延とOpenAIの売上未達報道が重なり、AI半導体からメモリーまで全面安となった。12/4の東京・韓国市場でも半導体が大きく下げたが、個別の材料は報じられていない。"},
+    {"sector": "hyper", "note": "OpenAIの売上未達報道で、OpenAIと大型契約を結ぶOracle・CoreWeave・Nebiusが大きく下げた。Oracleは資金調達への懸念がCDSの上昇にも表れている。"},
+    {"sector": "dcinfra", "note": "AI設備投資の先行きへの懸念でCelestica・Vertiv・Dellなどサーバー・冷却関連が広く下げた。個別の材料は報じられていない。"},
+    {"sector": "power", "note": "GE Vernovaが格下げで下げ、Constellation・Bloom EnergyもAI株安に連れ安した。データセンター向け電力需要の見通しがOpenAIの成長鈍化でどこまで割り引かれるかが焦点になる。"},
+    {"sector": "space", "note": "AI株の急落と同じ日に業界全体が下げた。個別の材料は確認できていない。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/4、HSBCが買いに格上げし目標株価を大きく引き上げ、AIによる暗号解読の可能性を理由に耐量子暗号の需要を挙げた。", "source": "https://www.tipranks.com/news/the-fly/rivian-and-ford-upgraded-coca-cola-downgraded-wall-streets-top-analyst-calls-thefly-news"},
+    {"ticker": "NET", "note": "12/4は前日の急騰に続きセキュリティ株とともに上げた。当日の個別の材料は報じられていない。", "source": ""},
+    {"ticker": "FTNT", "note": "12/4、Scotiabankが耐量子暗号への移行でファイアウォールの買い替えが前倒しされるとして格上げした。", "source": "https://www.gurufocus.com/news/9240615/fortinet-ftnt-stock-is-up-66-today-scotiabank-upgrade"},
+    {"ticker": "FSLY", "note": "個別の材料は報じられていない", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Anthropic", "ticker": "ANT", "sector": "hyper", "reason": "12/4はOpenAIの売上未達報道で連れ安したが、12/21前にNasdaq-100へ採用されると報じられた。OpenAIの成長鈍化がAI開発会社全体の問題か、OpenAI固有の問題かを測る比較対象になる。"},
+    {"name": "TeraWulf", "ticker": "WULF", "sector": "dcinfra", "reason": "Anthropic向けに貸し出すケンタッキー州のデータセンター建設資金として50億ドルの高利回り債を発行するとFTが報じ、12/4に下げた。AIデータセンターの借入依存が市場にどう受け止められるかを見る銘柄になる。"}
+  ],
+  "watch_next": [
+    "NVIDIAが10-Qの提出遅延の理由と提出時期を開示するか（遅延届の提出の有無）",
+    "来週のFOMCでの利上げ幅と、雇用者数の減少を受けた声明の変化",
+    "来週予定のBroadcom・Oracle・Adobe決算で、OpenAI関連の受注と資金計画にどう触れるか",
+    "耐量子暗号を理由にした格上げが続くか、セキュリティ各社が具体的な受注を示すか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
