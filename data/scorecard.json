@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:02:12+09:00",
+ "updated": "2026-12-06T07:02:16+09:00",
  "rule": {
   "hit_pct": 1.0,
   "benchmark": "watchlist equal-weight",
@@ -177,16 +177,16 @@
    }
   },
   "last_30d": {
-   "closed": 10,
+   "closed": 9,
    "hit": 3,
-   "miss": 7,
+   "miss": 6,
    "flat": 0,
-   "withdrawn": 7,
-   "hit_rate": 30.0,
-   "strict_hit_rate": 30.0,
-   "avg_signed_ret": -13.59,
-   "avg_excess": -7.92,
-   "beat_bench_rate": 10.0
+   "withdrawn": 6,
+   "hit_rate": 33.3,
+   "strict_hit_rate": 33.3,
+   "avg_signed_ret": -13.9,
+   "avg_excess": -8.52,
+   "beat_bench_rate": 11.1
   }
  },
  "history": [
@@ -480,6 +480,15 @@
   },
   {
    "date": "2026-12-05",
+   "closed": 11,
+   "hit_rate": 27.3,
+   "strict_hit_rate": 27.3,
+   "avg_excess": -7.74,
+   "beat_bench_rate": 9.1,
+   "open": 8
+  },
+  {
+   "date": "2026-12-06",
    "closed": 11,
    "hit_rate": 27.3,
    "strict_hit_rate": 27.3,

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "kind": "weekly",
+  "headline": "今週の振り返り：NSAの耐量子暗号への移行要請でセキュリティ株が週間で急騰、Cloudflare・Palo Altoは高値更新　NVIDIAは10-Q提出遅延とOpenAI売上未達報道で週末に急落し週の負け組",
+  "market_summary": "11/30〜12/4の米国市場は、週前半にAI株の買い戻しが続いたものの、12/4にNVIDIAが期限の四半期報告書（10-Q）を提出しないとの報道とOpenAIの売上が社内目標を下回ったとの報道が重なり、半導体・AIクラウド・電力まで広く売られて週を終えた。11月の雇用統計は雇用者数が減ったが、12/8〜9のFOMCでの利上げ観測は残った。業界別では、12/2にNSAなどがAIの進歩を受けて耐量子暗号への移行を急ぐよう求め、Cloudflareを含む大手8社が支持したことで、CDN・エッジ・セキュリティが週で突出して上げ、Bloom Energyは燃料電池の大型契約で急騰した一方、業務ソフトはMongoDB・Salesforceの決算で売られた。core 3社では、Cloudflareは共同声明の署名企業として買われ高値を更新、AkamaiはHSBCの格上げも加わり大きく上げ、NVIDIAは議会での聴取に続く10-Qの提出遅延で週の負け組となった。",
+  "movers": [
+    {"ticker": "NET", "direction": "up", "comment": "12/3にNSA・CISAの耐量子暗号への移行要請を支持する共同声明に署名企業として加わり、CEOのPrince氏が「もう訓練ではない」と発信して買われ、52週高値を更新した。週末もセキュリティ株の買いが続いた。"},
+    {"ticker": "FTNT", "direction": "up", "comment": "業界全体の上げに加え、12/4にScotiabankが耐量子暗号への移行でファイアウォールの買い替えが前倒しされるとして格上げし、AI株安の中で大きく上げた。"},
+    {"ticker": "PANW", "direction": "up", "comment": "AIによる暗号解読への警戒でセキュリティ株が一斉に買われ、上場来高値を付けた。決算など個別の材料ではなく業界全体の買いによる。"},
+    {"ticker": "BE", "direction": "up", "comment": "11/30にQuanta Computerの米国子会社とデータセンター向け燃料電池の供給契約を結び、SpaceXが採用するとのBloombergの報道も重なって急騰した。SpaceX採用は両社とも確認していない。"},
+    {"ticker": "SNDK", "direction": "up", "comment": "UBSの会議でCEOがNAND現物価格の下落を重く見過ぎだと反論し、大手クラウドとの長期契約で来期生産の約半分が埋まっていると述べた。GoldmanのMicron格上げもメモリー株を押し上げた。"},
+    {"ticker": "MDB", "direction": "down", "comment": "12/1引け後の決算は売上・利益とも予想を上回ったが、粗利率がわずかに予想を下回り売られた。Salesforceの見通し未達で業務ソフト全体に売りが広がり、週を通じて戻らなかった。"},
+    {"ticker": "ORCL", "direction": "down", "comment": "12/4のOpenAIの売上未達報道で、OpenAI向けの大型契約に依存する同社が売られ2023年5月以来の安値を付けた。来週予定の決算で資金計画とOpenAI関連の受注がどう示されるかが問われる。"},
+    {"ticker": "NVDA", "direction": "down", "comment": "議会の聴取で議員らがHuang氏が一部チップの中国流出を認めたと述べ、週末には決算日に出すのが通例の10-Qを期限の12/4までに提出しないと報じられ、SEC調査を巡る会計への懸念が再燃した。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "NSAの耐量子暗号への移行要請と大手8社の共同声明を受け、8銘柄すべてが週で大きく上げた業界唯一の勝ち組となった。週末のHSBC・Scotiabankの格上げで買いは個別にも広がったが、当局は差し迫った脅威ではないとしており、切り替え需要が2月の決算で受注の数字に表れるかが次の焦点になる。"},
+    {"sector": "semi", "note": "週前半はAMD・Micron・SanDiskなどメモリーとNVIDIA以外のAI半導体が買われたが、12/4のNVIDIAの10-Q提出遅延とOpenAIの売上未達報道で業界ぐるみで急落し、週の上げをほぼ失った。Astera LabsはMarvell CEOのUALink専用スイッチ否定発言で売られた。"},
+    {"sector": "saas", "note": "MongoDB・Salesforceの決算で利益率と見通しの弱さが示され、AIによる業務ソフトの内製化懸念が続いた。見通しを引き上げたSnowflakeとDatadogは週では上げた。"},
+    {"sector": "hyper", "note": "OpenAIの売上未達報道で、同社を大口顧客とするOracle・CoreWeave・Nebiusが週末に急落した。Microsoftも週を通じて売られた。"},
+    {"sector": "power", "note": "週前半は燃料電池のBloom Energyと東京の三菱重工業・日立製作所・フジクラが買われたが、週末はAI株安とGE Vernovaの格下げで電力・重電も売られた。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/4、HSBCが買いに格上げし目標株価を大幅に引き上げた。AIの数学能力の向上で従来の暗号が破られる可能性が高まったとしており、週前半のセキュリティ株の上げに続く材料となった。", "source": "https://www.tipranks.com/news/the-fly/rivian-and-ford-upgraded-coca-cola-downgraded-wall-streets-top-analyst-calls-thefly-news"},
+    {"ticker": "NET", "note": "12/3、NSAが国家安全保障システムに耐量子暗号への即時移行を指示し、CEOのPrince氏が事前に説明を受けたうえで「もう訓練ではない」と発信して大きく上げた。週後半も買いが続いた。", "source": "https://www.tikr.com/blog/cloudflare-soars-13-as-nsa-urges-post-quantum-shift-ceo-warns-this-is-no-longer-a-drill"},
+    {"ticker": "FTNT", "note": "12/4、Scotiabankが耐量子暗号への移行でファイアウォールの買い替えが前倒しされるとして格上げした。", "source": "https://www.gurufocus.com/news/9240615/fortinet-ftnt-stock-is-up-66-today-scotiabank-upgrade"}
+  ],
+  "suggestions": [
+    {"name": "Check Point Software", "ticker": "CHKP", "sector": "edge", "reason": "ScotiabankがFortinetの格上げで耐量子暗号への移行によるファイアウォールの買い替え前倒しを理由に挙げており、同じファイアウォール大手として同じ更新需要が受注に表れるかを比べる対象になる。"},
+    {"name": "Lattice Semiconductor", "ticker": "LSCC", "sector": "semi", "reason": "NSAが耐量子暗号への即時移行を求めたことで、機器の起動や暗号鍵を守る耐量子対応のFPGAを持つ同社に、サーバー・通信機器側の切り替え需要が及ぶかを確かめる価値がある。AI半導体の急落とは異なる材料で動く半導体として比較できる。"}
+  ],
+  "watch_next": [
+    "NVIDIAが10-Qの提出遅延の理由と提出時期を開示するか（遅延届の提出の有無）と、SEC調査の続報",
+    "12/9のFOMCでの利上げ幅と、12/10の11月CPI",
+    "12/9引け後のBroadcom・Adobe決算と来週予定のOracle決算で、AIの内部接続・OpenAI関連の受注と資金計画にどう触れるか",
+    "耐量子暗号を理由にした格上げが続くか、セキュリティ各社が具体的な受注を示すか"
+  ],
+  "ai_review": "今週は2件が閉じ、1勝1敗だった。Cloudflareの短期弱気は、暗号解読の噂による急騰は会社の発表が無く剥がれると読んだが、宣言の2日後にNSAが耐量子暗号への移行を公式に求め、Cloudflare自身が共同声明に署名して撤回条件の高値更新に触れた。噂の裏に政府への事前説明があり得ることを見落とし、出所の無い噂を「否定される側」に賭けたのが読みの甘さである。Dellの短期弱気は方向では的中したが、下げはウォッチリスト全体とほぼ同じで市場比では負けており、メモリー費用による利益率低下という根拠が効いたというより、相場全体の下げに乗った偶然の的中である。",
+  "data_quality": "ok"
+}
