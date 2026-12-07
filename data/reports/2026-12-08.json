@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-08",
+  "kind": "daily",
+  "headline": "NVIDIAの内部統制問題とFOMC前の警戒でAI株が続落、TeslaはSpaceXとの合併協議終了で急落　セキュリティ株は耐量子暗号相場の利益確定で全面安、Cloudflareは自社製品の脆弱性開示も重荷",
+  "market_summary": "12/7の米国市場はナスダックが前週末に続いて大きく下げ、S&P 500も下げた一方、ダウは小幅安にとどまった。NVIDIAが12/4に財務報告の内部統制に重要な不備があると開示したことへの警戒が続き、12/9のFOMCでの利上げ観測と長期金利の上昇も重なって、半導体・メモリー・AIクラウド・データセンター設備まで広く売られた。先週急騰したセキュリティ株は、耐量子暗号を巡る買いの反動で利益確定売りに押され、業界ぐるみで大きく下げた。一方、Meta・Alphabet・Microsoftなど大型プラットフォームとShopifyは上げ、資金はAIインフラから消費・広告関連へ移った。core 3社では、NVIDIAは12/9期限の10-Q提出を控えて続落し、Cloudflareはセキュリティ株安に加えて自社のコンテナ製品の脆弱性を開示して下げ、Akamaiは業界の中では下げが小さかった。",
+  "movers": [
+    {"ticker": "NVDA", "direction": "down", "comment": "12/4に取締役会によるHuang氏の調査を理由に内部統制の重要な不備を開示し、10-Qの提出を12/9まで延期した。提出内容と調査の範囲が見えるまで売りが続いた。"},
+    {"ticker": "TSLA", "direction": "down", "comment": "SpaceXとの合併協議が終了したことが証券当局への提出書類で明らかになり急落した。SpaceXは逆に上げた。"},
+    {"ticker": "SNDK", "direction": "down", "comment": "Bernsteinがメモリー価格の天井を指摘してMicronを格下げし、メモリー株全体が売られた。Micronも同じ理由で大きく下げた。"},
+    {"ticker": "OKTA", "direction": "down", "comment": "個別の材料は報じられておらず、先週の耐量子暗号を巡るセキュリティ株の上げの反動とソフトウェア株安に押された。"},
+    {"ticker": "CRWD", "direction": "down", "comment": "セキュリティ株の利益確定売りとAI減速懸念のハイテク安で下げ、株式交換で買収予定のZscalerも連動して下げた。"},
+    {"ticker": "BE", "direction": "down", "comment": "SpaceX関連の報道で先週急騰した反動に加え、Bloomberg Intelligenceがネオクラウドの2027〜2030年の投資予想を引き下げたことが重荷になった。"},
+    {"ticker": "VRT", "direction": "down", "comment": "NVIDIAの内部統制問題を受けたAIインフラ株売りと、相次ぐ目標株価の引き下げで下げた。GE VernovaもJPMorganが電力受注の天井を理由に格下げし下げた。"},
+    {"ticker": "META", "direction": "up", "comment": "個別の材料は報じられていない。AIインフラ株から大型プラットフォーム株へ資金が移る中で買われた。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "12/3からの耐量子暗号を巡る急騰の反動で、Mizuhoが10社の目標株価を引き上げたにもかかわらず業界全体に利益確定売りが出た。Akamai・Palo Altoは下げが比較的小さく、上昇幅の大きかったCrowdStrike・Zscaler・Okta・Fortinetが大きく下げた。"},
+    {"sector": "semi", "note": "NVIDIAの内部統制問題に、Bernsteinのメモリー価格天井論によるMicron格下げが重なり、メモリー・接続チップまで全面安となった。12/9引け後のBroadcom決算が業界の次の方向を決める。"},
+    {"sector": "dcinfra", "note": "Vertiv・Celestica・Dell・Super Microなど設備株がAI投資の減速懸念で売られた。12/10寄り前のCiena決算が光接続需要の確認材料となる。"},
+    {"sector": "power", "note": "GE VernovaがJPMorganの格下げで、Bloom Energyがネオクラウド投資予想の引き下げで下げた。一方、VistraやNTT・KDDIなど国内通信は底堅かった。"},
+    {"sector": "hyper", "note": "Meta・Microsoft・Alphabetは上げた一方、CoreWeaveは金額未定の有価証券の一括登録で希薄化が警戒され、Nebius・Oracleなど借入依存のAIクラウドが売られ、明暗が分かれた。"},
+    {"sector": "apps", "note": "Adobeの集計でサイバーマンデーの米国オンライン消費が前年を上回り、Shopifyが買われた。TeslaはSpaceXとの合併協議終了で急落した。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/7は個別の材料は報じられておらず、セキュリティ株全体の利益確定売りに連れて小幅に下げた。", "source": ""},
+    {"ticker": "NET", "note": "12/7にContainersとSandboxes製品で別の顧客の残存データを読めるおそれのある脆弱性を開示し（修正済み、悪用の形跡なしと説明）、セキュリティ株の利益確定売りと重なって下げた。", "source": "https://investing.com/news/stock-market-news/why-is-cloudflare-stock-sliding-today-93CH-5071595"},
+    {"ticker": "CRWD", "note": "12/7は個別の材料は無く、AI減速懸念のハイテク安と先週の耐量子暗号相場の利益確定で下げた。", "source": "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades"},
+    {"ticker": "ZS", "note": "12/7は個別の材料は無く、株式交換での買収が決まっているCrowdStrikeの下げに連動した。", "source": "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades"},
+    {"ticker": "OKTA", "note": "12/7は個別の材料は報じられておらず、セキュリティ株の利益確定とソフトウェア株安に押された。", "source": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html"},
+    {"ticker": "FTNT", "note": "12/7は個別の材料は報じられておらず、先週の格上げで急騰した分の利益確定売りが出た。", "source": "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades"},
+    {"ticker": "FSLY", "note": "個別の材料は報じられていない。", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Modexus Solutions（旧Modine）", "ticker": "MOD", "sector": "dcinfra", "reason": "Samsung Electronicsが時価総額の約2倍にあたる約150億ドルの現金で買収する最終調整に入ったとBloombergが報じ、12/7に急騰した。データセンター冷却設備の評価の物差しとなり、Vertivなど同業の売られ過ぎを測る材料になる。発表の有無と米国の外資審査が焦点。"}
+  ],
+  "watch_next": [
+    "12/9までにNVIDIAが10-Qを提出するか、内部統制の不備と取締役会の調査の範囲がどこまで開示されるか",
+    "12/9のFOMCでの利上げ幅とWarsh議長の会見、12/10の11月CPI",
+    "12/9引け後のBroadcomのAI半導体売上と次の四半期見通し、Adobeの2027年度見通し",
+    "セキュリティ株の利益確定が続くか、Cloudflareの脆弱性開示が顧客や格付けに波及するか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
