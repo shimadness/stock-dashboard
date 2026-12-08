@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "kind": "daily",
+  "headline": "SailPointの好決算でセキュリティ・クラウドソフト株が反発、Fortinet・Okta・Fastlyが急伸　NVIDIAの10-Q完成間近の報道で東京エレクトロン・ソフトバンクGが大幅高、FOMCは利上げ観測のまま12/9に結果",
+  "market_summary": "12/8の米国市場は、前日のハイテク売りの後に主要3指数がそろって反発し、ナスダックが主導した。FOMCが2日間の日程で始まり、市場は12/9の0.25%の利上げをほぼ織り込んだまま、長期金利と原油は上げた。業界別では、SailPointが7-9月期決算で「AIを使った攻撃が需要を押し上げている」と説明したことを機に、前日利益確定で売られたセキュリティ株とDatadog・Snowflakeなどクラウドソフト株が大きく買い戻された。東京市場では、NVIDIAの財務チームが四半期報告書を12/9に仕上げる見通しとのSemaforの報道で半導体株に安心感が広がり、東京エレクトロンとソフトバンクグループが日経平均を押し上げた。core 3社では、AkamaiとCloudflareがセキュリティ株の反発に連れて上げ、NVIDIAは10-Qの提出期限を前に小幅安で終えた。",
+  "movers": [
+    {"ticker": "FTNT", "direction": "up", "comment": "12/8は会社の新たな発表は無く、セキュリティ株の反発に乗った。12/2のUBS会議での説明、12/4のScotiabankの格上げから続く上げの延長と報じられている。"},
+    {"ticker": "OKTA", "direction": "up", "comment": "前週のNSAによる次世代暗号への移行要請を受け、AIエージェント向けを含むID管理の重要性が増すとの見方で買い戻された。SailPointの決算もID管理銘柄の追い風になった。"},
+    {"ticker": "FSLY", "direction": "up", "comment": "個別の材料は報じられていない。セキュリティ・エッジ株全体の反発の中で上げ幅が大きかった。"},
+    {"ticker": "DDOG", "direction": "up", "comment": "会社固有の材料は無く、SailPointの決算を機にしたクラウドソフト株の買い戻しで、9月からの下げの一部を取り戻した。"},
+    {"ticker": "SNOW", "direction": "up", "comment": "12/2の決算で製品売上見通しを引き上げたことを受け、Phillip Securitiesが格上げした。クラウドソフト株の反発も重なった。"},
+    {"ticker": "9984.T", "direction": "up", "comment": "NVIDIAの四半期報告書が12/9に完成する見通しとのSemaforの報道で、前日売られたAI関連株に買い戻しが入り、日経平均を押し上げた。"},
+    {"ticker": "8035.T", "direction": "up", "comment": "同じNVIDIAの報告書完成見通しの報道で半導体株に安心感が広がり、前日の下げから大きく反発した。"},
+    {"ticker": "CRDO", "direction": "down", "comment": "個別の材料は確認できていない。12/2のMarvell CEO発言以降、AIの内部接続チップ株への売りが続いている。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "前日の耐量子暗号相場の利益確定から一転し、SailPointの決算とアナリストの目標株価引き上げを受けて8社がそろって上げた。Fortinet・Fastly・Oktaの上げが大きく、Palo Alto・Cloudflareは相対的に小さかった。"},
+    {"sector": "saas", "note": "SailPointの決算を機にDatadog・Snowflake・MongoDB・Palantirなどが大きく買い戻された。OpenAIの売上停滞報道で売られた分の戻しで、会社固有の材料は少ない。"},
+    {"sector": "semi", "note": "米国ではNVIDIAが10-Qの提出期限を前に小幅安、AMD・Micronや接続チップのCredo・Astera Labsが下げ、買い戻しはソフトに偏った。12/9引け後のBroadcom決算が業界の次の方向を決める。"},
+    {"sector": "equip", "note": "東京エレクトロンがNVIDIAの報告書完成見通しの報道で反発した一方、米国のLam Researchは小幅安で、日米で反応が分かれた。"},
+    {"sector": "dcinfra", "note": "Dell・Vertivなどが前日の売りから小幅に戻した一方、Super Microは下げ止まらなかった。12/10寄り前のCiena決算が光接続需要の確認材料となる。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/8は個別の材料は報じられていない。セキュリティ株全体の反発に連れて前日の下げを取り戻した。", "source": ""},
+    {"ticker": "NET", "note": "12/8は個別の材料は確認できていない。前日の脆弱性開示による下げから、セキュリティ・クラウドソフト株の反発に連れて戻した。", "source": ""},
+    {"ticker": "FTNT", "note": "12/8は会社の新たな発表は無く、セキュリティ株の反発と12/4のScotiabank格上げから続く買いで上げた。", "source": "https://www.ibtimes.com.au/fortinet-shares-extend-cybersecurity-rally-1880079"},
+    {"ticker": "OKTA", "note": "12/8は前週のNSAの暗号移行要請を受けたID管理需要への期待で買われ、一時は上げ幅を広げた。", "source": "https://fool.com/investing/2026/12/08/why-okta-stock-rallied-on-tuesday"},
+    {"ticker": "FSLY", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "ZS", "note": "12/8は個別の材料は報じられておらず、買収予定のCrowdStrikeとともにセキュリティ株の反発に乗った。", "source": ""},
+    {"ticker": "CRWD", "note": "12/8は個別の材料は報じられておらず、SailPointの決算を機にしたセキュリティ・クラウドソフト株の反発に乗った。", "source": "https://www.tipranks.com/news/why-is-datadog-stock-ddog-jumping-today-december-8"},
+    {"ticker": "PANW", "note": "12/8は個別の材料は報じられていない。業界全体の反発に連れたが上げ幅は比較的小さかった。", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "SailPoint", "ticker": "SAIL", "sector": "edge", "reason": "12/8の7-9月期決算で売上が前年比17%増と伸び、AIを使った攻撃が需要を押し上げていると説明したことが、12/8のセキュリティ・クラウドソフト株全体の反発のきっかけになった。耐量子暗号とAIエージェント向けID管理の需要をOktaと並べて確認できる。"}
+  ],
+  "watch_next": [
+    "12/9中にNVIDIAが10-Qを提出するか、内部統制の不備と取締役会の調査の範囲がどこまで開示されるか",
+    "12/9のFOMCでの利上げ幅とWarsh議長の会見、12/10の11月CPI",
+    "12/9引け後のBroadcomのAI半導体売上と次の四半期見通し、Adobeの2027年度見通し",
+    "セキュリティ株の反発が続くか、12/10寄り前のCiena決算で光接続需要が確認されるか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
