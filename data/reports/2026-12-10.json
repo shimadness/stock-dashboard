@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "kind": "daily",
+  "headline": "FRBが0.25%利上げし2027年も2回の追加利上げを示唆、半導体はMicron主導で反発　セキュリティ株は再び全面安でCloudflareが急落　Broadcomは引け後にAI売上見通しを大きく引き上げ",
+  "market_summary": "12/9の米国市場は、FRBが予想どおり0.25%の利上げを全会一致で決め、2027年に2回の追加利上げを見込む見通しを示したことで引け前に下げたが、最後の1時間で戻し、ナスダックは小幅高、S&P 500とダウは横ばいで終えた。半導体は自社株買いの制限が解けたMicronが急伸して業界を押し上げ、データセンター機器もそろって反発した一方、セキュリティ株は前日の反発を打ち消して8社がそろって下げ、Microsoftは欧州委員会がAzureをゲートキーパーに指定したことで売られた。引け後はBroadcomが売上・AI半導体売上とも会社見通しを上回り、次の四半期のAI売上見通しを大きく積み増した。Adobeは2027年度のARR見通しがほぼ横ばいで、NVIDIAは延長期限内に10-Qを提出し数字の修正は無かったと報じられている。core 3社では、NVIDIAが半導体の反発に連れて上げ、Akamaiは横ばい、Cloudflareはセキュリティ株安の中で下げが最も大きかった。",
+  "movers": [
+    {"ticker": "MU", "direction": "up", "comment": "自社株買いの制限期間が明けたことで買いが入ったとMotley Foolが報じた。半導体全体の反発を主導した。"},
+    {"ticker": "NET", "direction": "down", "comment": "個別の材料は報じられていない。前週の耐量子暗号相場で高値圏にあり、セキュリティ株の全面安の中で下げ幅が最も大きかった。"},
+    {"ticker": "OKTA", "direction": "down", "comment": "個別の材料は報じられていない。前日のID管理需要への期待による上げを打ち消した。"},
+    {"ticker": "MSFT", "direction": "down", "comment": "欧州委員会がAzureをデジタル市場法のゲートキーパーに指定し、規制負担が意識された。"},
+    {"ticker": "ADBE", "direction": "down", "comment": "引け後の決算を前に売られた。決算は売上・利益が会社目標を上回ったが、ARRの伸びは目標に届かず2027年度のARR成長目標を約3%と低く置いた。"},
+    {"ticker": "8035.T", "direction": "down", "comment": "個別の材料は確認できていない。前日のNVIDIA報告書完成見通しによる急反発の分を失った。"},
+    {"ticker": "NBIS", "direction": "up", "comment": "個別の材料は確認できていない。半導体・AIインフラ株の反発の中で上げ幅が大きかった。"},
+    {"ticker": "SMCI", "direction": "up", "comment": "個別の材料は確認できていない。データセンター機器株の反発に連れて前週からの下げの一部を戻した。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "SailPoint決算で反発した前日から一転し、8社がそろって下げた。業界横断の材料は報じられておらず、FOMCを前にした高評価株の利益確定と市場は見ている。Akamaiだけが横ばいで踏みとどまった。"},
+    {"sector": "semi", "note": "FOMC前に売られた後、Micronの急伸を起点に引けにかけて半導体指数が大きく戻した。韓国のSK hynix・Samsungは米国の反発前に下げた。引け後のBroadcom決算でAI半導体の需要見通しが上積みされ、12/10の業界の方向を決める。"},
+    {"sector": "saas", "note": "MicrosoftのEU規制、Adobeの決算前の売り、Salesforceの続落で業務ソフトが軟調だった。Adobeの2027年度ARR見通しの弱さは、AIによる業務ソフトの置き換え懸念を改めて意識させる。"},
+    {"sector": "dcinfra", "note": "Super Micro・Celestica・Western Digitalなどが半導体の反発に連れてそろって上げた。12/10寄り前のCiena決算が光接続需要の確認材料となる。"},
+    {"sector": "equip", "note": "東京エレクトロンとアドバンテストが前日の急反発の分を失った一方、米国のApplied Materialsは半導体の反発に連れて上げ、日米で反応が分かれた。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "小動き", "source": ""},
+    {"ticker": "NET", "note": "12/9は個別の材料は報じられていない。セキュリティ株の全面安の中で前日の反発分以上を失った。", "source": ""},
+    {"ticker": "OKTA", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "FSLY", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "FTNT", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "ZS", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "CRWD", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "PANW", "note": "個別の材料は報じられていない", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "AeroVironment", "ticker": "AVAV", "sector": "防衛・ドローン", "reason": "12/9に約34%急伸し、FOMCの日の米国市場で最大級の上げとなったとMotley Foolが報じた。宇宙・衛星事業も持つ防衛テック企業で、上昇の理由と、ウォッチリストの宇宙・衛星株との連動を確認できる。"}
+  ],
+  "watch_next": [
+    "12/10の11月CPIで、FRBが示した2027年の追加利上げ見通しが裏づけられるか",
+    "Broadcomの決算を受けた12/10のAI半導体株の反応、特にAstera Labs・Credoなど内部接続チップへの波及",
+    "12/10寄り前のCiena決算で光接続需要が確認されるか",
+    "NVIDIAの10-Qで内部統制の不備と取締役会の調査の範囲がどう記載されたか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
