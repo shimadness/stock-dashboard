@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "kind": "daily",
+  "headline": "利上げ翌日のCPIとNscaleのデータセンター建設停止報道でAI株が総崩れ、ダウは一時1,000ドル超安　Broadcomだけが決算で逆行高、NVIDIAは10-Qで罰金リスクを記載し続落",
+  "market_summary": "12/10の米国市場は、前日のFRBの利上げと2027年の追加利上げ見通しに続き、11月のCPIが前年比で高い伸びを保ったことで長期金利が一時5%に迫り、ダウが一時1,000ドルを超えて下げるなど主要3指数がそろって大きく下げた。英国のNscaleが資金繰りの悪化でAnthropic向けのウェストバージニア州のデータセンター建設を資金調達の完了まで止めたとBloombergが報じ、AIインフラの資金調達への不安が半導体・製造装置・ネオクラウド・データセンター設備・電力まで広く波及した。前日まで売られたセキュリティ株も8社がそろって下げ、業界別でほぼ全面安となった中、BroadcomだけがAI半導体売上の大幅増を好感されて上げた。core 3社では、NVIDIAが延長期限内に提出した四半期報告書で大きな罰金・制裁を受ける可能性を記載したと報じられて続落し、AkamaiとCloudflareは個別の材料が無いままセキュリティ株安に連れて下げた。",
+  "movers": [
+    {"ticker": "NVDA", "direction": "down", "comment": "四半期報告書の提出後初めての通常取引で、輸出規制違反を巡り大きな罰金・制裁を受ける可能性を記載したと報じられ、金利上昇とAIインフラ売りも重なって続落した。"},
+    {"ticker": "AVGO", "direction": "up", "comment": "前日引け後の決算でAI半導体売上が前年の3倍超に伸び、次の四半期のAI売上見通しも積み増したことで、ハイテク全面安の中で数少ない上昇銘柄となった。"},
+    {"ticker": "AMAT", "direction": "down", "comment": "AI投資の資金調達不安が強まると半導体メーカーが装置発注を先送りしやすいとの見方から、Lam Researchとともに製造装置株が大きく売られた。"},
+    {"ticker": "NBIS", "direction": "down", "comment": "Nscaleが資金繰り悪化でAnthropic向けデータセンターの建設を止めたとの報道で、借入に頼って設備を増やすネオクラウド各社に資金調達不安が波及し、CoreWeaveとともに売られた。"},
+    {"ticker": "VRT", "direction": "down", "comment": "データセンター建設停止の報道で電源・冷却設備の受注先送りが意識され、GE Vernova・Bloom Energyなど設備・電力株とともに下げた。"},
+    {"ticker": "CRDO", "direction": "down", "comment": "Broadcom決算で内部接続の需要は確認されたものの、AIインフラ全体の売りと金利上昇で、高値から大きく下げた接続チップ株の売りが続いた。"},
+    {"ticker": "SNDK", "direction": "down", "comment": "前日にMicronが急伸したメモリー株は、金利上昇とAI投資の資金調達不安で利益確定売りに押された。"},
+    {"ticker": "FSLY", "direction": "down", "comment": "個別の材料は報じられておらず、セキュリティ株の全面安と金利上昇による小型成長株の売りで業界内で最も大きく下げた。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "前日に続き8社がそろって下げ、Fastly・Okta・Cloudflare・Akamaiの下げが大きかった。個別の材料は報じられておらず、利上げとCPIを受けた成長株売りが耐量子暗号を理由に買われてきた業界に続いた。"},
+    {"sector": "semi", "note": "Broadcomの好決算は業界の買いにつながらず、Nscaleの建設停止報道と長期金利の上昇でNVIDIA・AMD・Intel・接続チップ・メモリーが広く売られた。前日に引けた韓国市場ではSK hynixとSamsungが上げていた。"},
+    {"sector": "equip", "note": "Applied MaterialsとLam Researchが大きく下げ、AI投資の減速局面で発注が真っ先に削られる装置株の性格が意識された。東京エレクトロン・アドバンテストは米国の下げの前に引けている。"},
+    {"sector": "hyper", "note": "Nscaleの建設停止報道でNebius・CoreWeaveなどネオクラウドが大きく下げ、Microsoft・Alphabet・Amazonなど大手も全面安に連れた。Oracleは12/14引け後の決算を控える。"},
+    {"sector": "dcinfra", "note": "Vertiv・Dell・Super Micro・Lumentumなどデータセンター機器がそろって下げ、建設停止報道が設備受注の先送り懸念につながった。前日寄り前のCienaは利益が予想に届かず急落したと報じられている。"},
+    {"sector": "power", "note": "データセンター向けの電源を担うGE Vernova・Bloom Energyが大きく下げ、Nscaleの計画に電源を供給するCaterpillarもダウの下げを主導した。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/10は個別の材料は報じられていない。セキュリティ株の全面安と金利上昇による成長株売りに連れて下げた。", "source": ""},
+    {"ticker": "NET", "note": "12/10は個別の材料は報じられていない。前日に続くセキュリティ株安と金利上昇の中で下げた。", "source": ""},
+    {"ticker": "FSLY", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "OKTA", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "CRWD", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "ZS", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "PANW", "note": "個別の材料は報じられていない", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Caterpillar", "ticker": "CAT", "sector": "power", "reason": "Nscaleが建設を止めたAnthropic向けウェストバージニア州のデータセンター計画に電源を供給しており、12/10はダウの下落率首位となった。発電機・ガスタービンのデータセンター向け受注がAI投資の資金調達不安にどこまで左右されるかを測る銘柄として確認したい。"}
+  ],
+  "watch_next": [
+    "Nscaleの資金調達が完了するか、ほかのネオクラウドやデータセンター開発会社に建設停止・延期が広がるか",
+    "12/14引け後のOracle決算で、AI設備投資に伴うフリーキャッシュフローと資金調達計画がどう示されるか",
+    "長期金利が5%を上回るか、FRBの2027年の追加利上げ観測がどこまで強まるか",
+    "NVIDIAの四半期報告書に記載された罰金・制裁リスクの続報と、取締役会の調査の進み具合"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
