@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-12",
+  "kind": "daily",
+  "headline": "ハイテクが前日の総崩れから反発しナスダック上昇、Broadcomは決算後4日続伸　ネオクラウドは建設停止報道で2日続落、Cloudflareは材料なく続落",
+  "market_summary": "12/11の米国市場は、前日のAIインフラ資金調達不安による総崩れから半導体などハイテク株が買い戻され、ナスダックが上げ、S&P 500は小幅高、ダウは原油安でエネルギー株が売られて下げた。中東情勢の緊張緩和期待で原油が下がり、長期金利も低下したが、主要指数は週間では2週続けて下げ、11月のCPIで物価の高止まりが確認されたことでFRBの追加利上げ見通しが重しとして残った。業界別では決算で好調なAI半導体売上を示したBroadcomが半導体の反発を主導した一方、Nscaleのデータセンター建設停止報道を受けたネオクラウド株は2日続けて売られ、日本・韓国の半導体と製造装置は前日の米国の急落を受けて大きく下げた。core 3社では、NVIDIAが半導体の反発に連れて小反発し、Akamaiも上げたが、Cloudflareは個別の材料が無いままセキュリティ株の中で下げが最も大きかった。",
+  "movers": [
+    {"ticker": "AVGO", "direction": "up", "comment": "前週の決算でAI半導体売上が前年比245%増と市場予想を上回り、見通しも強かったことが引き続き買われ、4日続伸で週間でも大きく上げたとCNBCが報じた。"},
+    {"ticker": "MU", "direction": "up", "comment": "前日のAIインフラ売りで下げた分を、ハイテク株の買い戻しの中で取り戻した。個別の新しい材料は確認できていない。"},
+    {"ticker": "META", "direction": "up", "comment": "ハイテク株の反発の中で上げ幅が大きかったとCNBCが報じたが、当日の個別の材料は確認できていない。"},
+    {"ticker": "SHOP", "direction": "up", "comment": "当日の個別の材料は確認できていない。12/7にMetaのAIエージェントMuseが欧州で始まりShop Payで決済できることが好感された流れが続いている。"},
+    {"ticker": "CRWV", "direction": "down", "comment": "NscaleがAnthropic向けのウェストバージニア州のデータセンター建設を止めたとの報道を受け、Nebius・Irenとともにネオクラウド株が2日続けて売られたとCNBCが報じた。"},
+    {"ticker": "NET", "direction": "down", "comment": "当日の個別の材料は報じられていない。12/9に暗号資産支持者の間で広がった未確認の侵害の噂をCFOが否定した後も、セキュリティ株の中で売りが止まっていない。"},
+    {"ticker": "DELL", "direction": "down", "comment": "個別の材料は確認できていない。データセンター建設の停止・延期が広がればAIサーバーの出荷が後ずれするとの見方から、ネオクラウド株とともに売られた。"},
+    {"ticker": "000660.KS", "direction": "down", "comment": "個別の材料は確認できていない。前日の米国でのAIインフラ株の総崩れを受け、Samsung Electronicsとともにメモリー株が大きく売られた。"}
+  ],
+  "sector_notes": [
+    {"sector": "semi", "note": "米国はBroadcomの決算を支えに全面反発したが、韓国のメモリー2社は前日の米国の急落を受けた売りが先に出て逆行した。"},
+    {"sector": "equip", "note": "米国のASML・Applied Materials・Lamは反発した一方、東京エレクトロン・アドバンテスト・信越化学は前日の米国の装置株安を受けて大きく下げた。"},
+    {"sector": "edge", "note": "Cloudflare・Fastlyが続落し業界全体も下げたが、Akamai・Fortinet・Palo Altoは小幅に上げ、売りは高値圏の銘柄と小型株に偏った。"},
+    {"sector": "saas", "note": "ハイテク反発の中でもServiceNow・Datadog・Snowflakeが売られ、AIによる既存ソフトウェアの置き換え懸念と金利高で戻りが鈍い。"},
+    {"sector": "hyper", "note": "Metaが大きく上げた一方、CoreWeave・Nebiusは資金調達不安で続落し、さくらインターネットも国内で売られた。"},
+    {"sector": "power", "note": "原油安でエネルギー株が売られ、公益株も下げる中、Vistra・Constellationなど電力株が軟調だった。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/11は個別の材料は報じられていない。セキュリティ株安の中で小幅に上げた。", "source": ""},
+    {"ticker": "NET", "note": "12/11は個別の材料は報じられていない。12/9の急落は暗号資産支持者の間で広がった未確認の侵害の噂によるもので、CFOは同日に「侵害は受けていない」と否定している。", "source": "https://247wallst.com/investing/2026/12/10/a-crypto-rumor-just-knocked-7-off-cloudflare-stock/"}
+  ],
+  "suggestions": [
+    {"name": "Applied Digital", "ticker": "APLD", "sector": "hyper", "reason": "Nscaleの資金繰り悪化によるデータセンター建設停止でネオクラウド株が2日続落しており、借入でAI向けデータセンターを建てて貸す同業の資金調達条件と建設計画が同じ不安にさらされるかを確認する価値がある。"},
+    {"name": "Coherent", "ticker": "COHR", "sector": "dcinfra", "reason": "BroadcomがAI半導体売上の大幅増を示し4日続伸しており、AIクラスタの接続量が増えれば光トランシーバーの需要に波及するため、AIインフラ売りの中で光部品株が連れ安しているかを確認したい。"}
+  ],
+  "watch_next": [
+    "12/14引け後のOracle決算で、AI設備投資に伴うフリーキャッシュフローと資金調達計画がどう示されるか",
+    "Nscaleの資金調達が完了するか、ほかのネオクラウドやデータセンター開発会社に建設停止・延期が広がるか",
+    "原油安と長期金利の低下が続き、FRBの2027年の追加利上げ観測が和らぐか",
+    "Cloudflareの売りが止まるか、侵害の噂に関する会社の追加説明が出るか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
