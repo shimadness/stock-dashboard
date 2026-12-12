@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-13",
+  "kind": "weekly",
+  "headline": "今週の振り返り：利上げとNscaleの建設停止報道でAIインフラ株が2週続落、Cloudflareは週間で最大の負け組　Broadcomは決算で逆行高、ShopifyはCyber Mondayの好調で勝ち組",
+  "market_summary": "今週の米国市場は、12/9のFOMCで0.25%の利上げと2027年の追加利上げ示唆、12/10の11月CPIでの物価高止まり、同日のNscaleによるデータセンター建設停止報道が重なり、AIインフラ株が売られて主要指数は2週続けて下げた。週末12/11は半導体を中心に買い戻されたが、週初の下げを取り戻すには至らなかった。業界別では、Broadcomが決算でAI半導体売上の大幅増と強い見通しを示して半導体の中で独り勝ちとなった一方、ネオクラウド・データセンター機器・燃料電池など借入と建設計画に依存する銘柄が大きく売られ、耐量子暗号相場で急騰したセキュリティ株は週初から利益確定に押された。core 3社では、Cloudflareが利益確定と暗号資産支持者の間で広がった未確認の侵害の噂で連日売られて週間の負け組となり、NVIDIAも10-Qでの罰金リスクの記載と業界ぐるみの売りで続落したが、Akamaiはセキュリティ株安の中で横ばいを保った。",
+  "movers": [
+    {"ticker": "SHOP", "direction": "up", "comment": "週初にAdobe AnalyticsのCyber Monday（米国オンライン消費が前年比9.5%増）の集計が好感されたとCNBCが報じ、MetaのAIエージェントMuseでShop Pay決済が使える流れも続いた。週末の急伸の個別材料は確認できていない。"},
+    {"ticker": "AVGO", "direction": "up", "comment": "12/9引け後の決算でAI半導体売上が市場予想を上回り次の四半期の見通しも強く、AIインフラ株の総崩れの中で週を通じて逆行高となった。"},
+    {"ticker": "META", "direction": "up", "comment": "週末のハイテク反発で上げ幅が大きかったが、週間の個別材料は確認できていない。AIエージェントMuseの欧州開始が引き続き材料視されている。"},
+    {"ticker": "NET", "direction": "down", "comment": "週初の耐量子暗号相場の利益確定に、自社製品の脆弱性開示と12/9の暗号資産支持者の間で広がった未確認の侵害の噂が重なった。CFOは噂を否定したが、週末まで売りが止まらなかった。"},
+    {"ticker": "BE", "direction": "down", "comment": "個別の材料は確認できていない。データセンター建設の停止・延期が広がれば敷地内発電の受注も後ずれするとの見方から、AIインフラ株とともに売られた。"},
+    {"ticker": "NBIS", "direction": "down", "comment": "NscaleがAnthropic向けデータセンターの建設を止めたとの報道で、借入で設備を増やすネオクラウド株の資金調達不安が強まり、CoreWeaveとともに週後半に続落した。"},
+    {"ticker": "TSLA", "direction": "down", "comment": "12/7にSpaceXとの合併協議が双方の特別委員会で合意に至らず終了したことが開示され、週初に急落したとCNBCが報じた。"},
+    {"ticker": "SNDK", "direction": "down", "comment": "12/7のAIインフラ株売りでメモリー株の中で下げが大きかったとCNBCが報じ、週後半のNscale報道でも戻りが鈍かった。"}
+  ],
+  "sector_notes": [
+    {"sector": "semi", "note": "Broadcomの決算とMicronの反発で週末に持ち直したが、NVIDIAの10-Q問題とAIデータセンター投資の後ずれ懸念で大半の銘柄が週間で下げ、Sandisk・Credoなど高値から大きく下げた銘柄ほど売られた。"},
+    {"sector": "equip", "note": "米国の装置株は週末に反発したが、日本の東京エレクトロン・アドバンテスト・信越化学は米国の急落を受けた売りが週後半に集中した。"},
+    {"sector": "edge", "note": "耐量子暗号相場で上げた分の利益確定が週初から続き、Cloudflare・Okta・CrowdStrike・Zscaler・Fastlyが週間で大きく下げた。Akamai・Fortinetは週間で小動きにとどまり、前週の上げ幅が大きかった高評価銘柄に売りが偏った。"},
+    {"sector": "saas", "note": "利上げとAIによる既存ソフトウェアの置き換え懸念で、ServiceNow・Datadog・Snowflakeが週を通じて売られた。"},
+    {"sector": "hyper", "note": "CoreWeaveの増資枠登録とNscaleの建設停止報道でネオクラウド株が大きく売られた一方、Metaは週間で上げ、大手と借入依存の新興勢の差が広がった。"},
+    {"sector": "dcinfra", "note": "データセンター建設の停止・延期懸念でDell・Super Micro・Vertivが週間で大きく下げた。"},
+    {"sector": "power", "note": "Bloom Energy・GE Vernova・Constellationなどデータセンター需要を織り込んだ電力・重電株が売られ、通信のNTT・KDDIは底堅かった。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "週間では小動き。今週は個別の材料は報じられていない。", "source": ""},
+    {"ticker": "NET", "note": "12/9の急落は、CEOのビットコイン暗号に関する投稿をきっかけに暗号資産支持者の間で広がった未確認の侵害の噂によるもので、CFOは同日に「根拠は無い」と否定し、10-12月期に初のGAAP黒字を見込むと述べた。12/10・12/11の続落には個別の材料は報じられていない。", "source": "https://247wallst.com/investing/2026/12/10/a-crypto-rumor-just-knocked-7-off-cloudflare-stock/"},
+    {"ticker": "CRWD", "note": "12/7に会社の材料が無いまま、AI減速懸念のハイテク売りと耐量子暗号相場の利益確定で大きく下げた。次の決算は3月上旬の予定と報じられている。", "source": "https://finance.yahoo.com/markets/stocks/articles/zscaler-sinks-7-crowdstrike-slides-191615969.html"},
+    {"ticker": "ZS", "note": "CrowdStrikeによる全額株式での買収（1株あたりCrowdStrike株1.135株）が決まっているため、12/7以降はCrowdStrikeの下げにそのまま連動した。", "source": "https://finance.yahoo.com/markets/stocks/articles/zscaler-sinks-7-crowdstrike-slides-191615969.html"},
+    {"ticker": "OKTA", "note": "12/7に耐量子暗号相場の利益確定で大きく下げ、その後も戻らなかった。会社固有の材料は報じられていない。", "source": "https://finance.yahoo.com/markets/stocks/articles/zscaler-sinks-7-crowdstrike-slides-191615969.html"}
+  ],
+  "suggestions": [
+    {"name": "Seagate Technology", "ticker": "STX", "sector": "dcinfra", "reason": "今週はSandiskが週間で大きく売られ、12/17にはMicronの決算でAI向けメモリー・ストレージ需要の見通しが示されるため、データセンター向けHDDの受注に同じ後ずれ懸念が波及しているかを確認したい。"},
+    {"name": "キオクシア", "ticker": "285A.T", "sector": "semi", "reason": "製造の合弁相手であるSandiskがAIインフラ売りで週間の負け組となっており、12/17のMicron決算でNAND価格と需要の見通しがどう示されるかで同社の評価も動くため。"}
+  ],
+  "watch_next": [
+    "12/14引け後のOracle決算で、AI設備投資に伴うフリーキャッシュフローと最大200億ドルの資金調達の中身がどう示されるか",
+    "12/17引け後のMicron決算で、会社見通しの売上約615億ドル・粗利率約86%を達成し、12-2月期もHBM・DRAMの値上がりが続くと示すか",
+    "Nscaleの資金調達が完了するか、ほかのネオクラウドやデータセンター開発会社に建設停止・延期が広がるか",
+    "Cloudflareの売りが止まるか、セキュリティ株の利益確定が一巡するか"
+  ],
+  "ai_review": "今週判定が出たのは短期弱気のNVIDIA（11/30宣言）で、期限の終値が基準を大きく下回り的中した。ただし根拠に挙げた議会公聴会と出荷追跡法案は株価をほとんど動かさず、実際の下げは10-Qの提出遅延、OpenAIの売上未達報道、Nscaleの建設停止報道という想定外の材料によるもので、方向は合ったが機構の読みは外れており、偶然の要素が大きい。また中期強気のCrowdStrikeは「12月上旬の決算」を材料に宣言したが、次の決算は3月上旬と報じられ、材料の日付を確かめずに段を選んだ誤りがあった。撤回条件には触れていないため保有を続けるが、根拠の半分は既に失われている。",
+  "data_quality": "ok"
+}
