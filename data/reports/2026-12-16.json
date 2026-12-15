@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "kind": "daily",
+  "headline": "11月PPIのコア上振れで1月利上げ観測が強まりダウは大幅反落、NVIDIAは年初来安値を更新　Cloudflareは過去最大86億ドルのAI契約で急伸、Oracleは決算を好感",
+  "market_summary": "12/15の米国市場は、11月の卸売物価で食品・エネルギーを除くコアが上振れし、FRBの1月の追加利上げ観測が強まってダウが大幅に反落した。原油安でエネルギー株も売られ、Goldman Sachsは12カ月以内の景気後退確率を引き上げたと報じられている。業界別では半導体と製造装置が売られた一方、Oracleが決算を好感して急伸し、セキュリティ・CDNやデータセンターREITは逆行高となった。core 3社では、NVIDIAが支持線とされた水準を割り込んで年初来安値を更新し、Cloudflareは米国のAI研究所との過去最大の契約で急伸、Akamaiは小動きだった。",
+  "movers": [
+    {"ticker": "NET", "direction": "up", "comment": "名前を伏せた米国のAI研究所と7年・86億ドル超の契約を結び、同社として初めて単一顧客向けに専用CPU基盤を用意すると発表した。あわせて10-12月期と通期の売上見通しを引き上げた。"},
+    {"ticker": "ORCL", "direction": "up", "comment": "12/14引け後の決算で予想を上回る利益と強い売上見通しを示し、通常取引でも買いが続いた。データセンター建設で現金流出が続く点は残り、AI投資の資金繰りへの懸念は消えていないと報じられている。"},
+    {"ticker": "FSLY", "direction": "up", "comment": "4日続落の後に大きく反発した。Cloudflareの大型契約でエッジ・CDN各社に買いが波及した形で、会社固有の材料は報じられていない。"},
+    {"ticker": "DDOG", "direction": "up", "comment": "前日に続きソフトウェア株の買い戻しで上げた。会社固有の材料は報じられていない。"},
+    {"ticker": "EQIX", "direction": "up", "comment": "Barclaysが投資判断をOverweightへ引き上げたことを受けて上げ、データセンターREITのDigital Realtyにも買いが広がった。"},
+    {"ticker": "NVDA", "direction": "down", "comment": "下値の支えとされた水準を割り込み、2025年5月以来の安値で引けた。Huang氏の復帰をめぐる監視と、同社製チップの中国流出に対する議会の懸念が重しと報じられている。"},
+    {"ticker": "UBER", "direction": "down", "comment": "TeslaのCybercabがオースティンで混雑時の料金をUberより大幅に下回るとの比較が広まり、52週安値を更新した。12/11のWells Fargoの格下げに続き、ロボタクシーによる本業の侵食懸念が続いている。"},
+    {"ticker": "SNDK", "direction": "down", "comment": "12/17のMicron決算を前に、SK hynix・Samsungとともにメモリー株が売られた。会社固有の材料は報じられていない。"}
+  ],
+  "sector_notes": [
+    {"sector": "semi", "note": "コアPPIの上振れによる利上げ観測でNVIDIAとメモリー株が売られ、ArmやAMDなど一部だけが買い戻された。12/17のMicron決算とLutnick商務長官の上院証言が次の方向を決める。"},
+    {"sector": "equip", "note": "アドバンテストとApplied Materialsが半導体安に連れて下げた。ASMLは横ばいで、個別の材料は報じられていない。"},
+    {"sector": "edge", "note": "Cloudflareの過去最大のAI契約を受け、Fastly・Oktaを中心に全面高となった。AI企業の推論・計算需要がエッジ事業者の受注として表れた初の大型事例と市場は見ている。Akamaiは小動きで、買いは広がらなかった。"},
+    {"sector": "saas", "note": "Datadogが前日に続いて上げた一方、Adobe・Salesforceは売られ、AIによる置き換え懸念の中で銘柄の選別が続いている。"},
+    {"sector": "hyper", "note": "Oracleが決算を好感して急伸し、CoreWeaveも上げた。大型クラウドではMicrosoft・Alphabetが半導体安とともに売られた。"},
+    {"sector": "power", "note": "BarclaysのEquinix格上げを受けてデータセンターREITが買われ、Constellationも上げた。原油安によるエネルギー株売りはウォッチリストの電力株には広がらなかった。"},
+    {"sector": "apps", "note": "UberがTeslaのロボタクシー料金との比較で年初来安値を更新し、ロボタクシーによる配車事業の侵食懸念が続いている。"}
+  ],
+  "focus_notes": [
+    {"ticker": "NET", "note": "米国のAI研究所と7年・86億ドル超の契約（専用CPU基盤79億ドル・前払いのサービス利用7.5億ドル超）を発表し、12/15の取引で急伸した。2027年末までに全量を稼働させ、約23億ドルの設備投資は新たな借入・増資なしに手元資金で賄う。", "source": "https://finance.yahoo.com/markets/stocks/article/cloudflare-stock-jumps-after-landing-an-86b-ai-deal-its-biggest-ever-154118466.html"},
+    {"ticker": "AKAM", "note": "小動き", "source": ""},
+    {"ticker": "FSLY", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "OKTA", "note": "個別の材料は報じられていない", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Lyft", "ticker": "LYFT", "sector": "apps", "reason": "UberがTeslaのCybercabとの料金比較で52週安値を更新し、ロボタクシーによる配車事業の侵食懸念が強まっている。Waymoと提携する同業のLyftがこの懸念で同じように売られるのか、提携先として評価されるのかを比べることで、配車大手の値動きが業界全体の問題か会社固有の問題かを見分けられる。"}
+  ],
+  "watch_next": [
+    "12/16の11月小売売上高が、コアPPIの上振れで強まったFRBの1月追加利上げ観測と長期金利をどう動かすか",
+    "12/17引け後のMicron決算と同日のLutnick商務長官の上院証言で、メモリー需要の後ずれ懸念とNVIDIAの中国流出問題がどう示されるか",
+    "Cloudflareの契約相手のAI研究所が明らかになるか、Akamai・Fastlyに同様の大型契約の発表が続くか",
+    "12/18の日銀会合と米国のトリプルウィッチングで、年初来安値圏のNVIDIAと東京の半導体株の需給がどう動くか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
