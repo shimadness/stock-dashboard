@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-17",
+  "kind": "daily",
+  "headline": "米中首脳の半導体協力報道とAppleのMicron向け85億ドル契約でフィラデルフィア半導体指数が7%近く急反発、CoreWeaveは投資適格ローンで急伸　Micron決算とLutnick証言は12/17",
+  "market_summary": "12/16の米国市場は、前日の利上げ観測による売りから反発し、ナスダックが大きく上げた。Trump大統領とXi国家主席が半導体分野で協力することで合意したと中国国営メディアが伝え、AppleがMicronと米国でのメモリー製造に85億ドルの契約を結んだことで、フィラデルフィア半導体指数は7%近く上げた。11月の小売売上高は予想どおり横ばいで、1月の追加利上げ観測は残ったまま、10年債利回りも高止まりした。業界別では半導体・メモリー・データセンター機器が全面高となり、CoreWeaveは投資適格の融資で資金繰り懸念が和らいで急伸した。core 3社では、NVIDIAが年初来安値から反発し、CloudflareとAkamaiは小幅に続伸した。",
+  "movers": [
+    {"ticker": "MU", "direction": "up", "comment": "Appleが同社と米国でのメモリー製造に関する85億ドルの契約を含む提携拡大を発表した。12/17引け後の決算を前に、メモリー株全体の買い戻しを主導した。"},
+    {"ticker": "AMD", "direction": "up", "comment": "米国が中国への半導体輸出を広げる用意があるとTrump大統領がXi国家主席に伝えたとの報道で、中国向け売上の回復期待から半導体の中で上げが目立った。北京側は詳細を示していない。"},
+    {"ticker": "CRWV", "direction": "up", "comment": "投資適格の大口顧客との長期契約を担保に、Fitch A-・Moody's Baa1の格付けを得た43億ドルの融資を確保し、11月に社債利回りが約18%まで上がった資金繰り懸念が和らいだと報じられている。12/21寄り前のNasdaq-100からの除外は変わらない。"},
+    {"ticker": "SNDK", "direction": "up", "comment": "中国のNAND増産と価格下落懸念で売られた後、Micron決算を前にした買い戻しで急伸した。Susquehannaが強気の判断を据え置いたことも支えとなったと報じられている。"},
+    {"ticker": "WDC", "direction": "up", "comment": "米中の半導体協力報道で記憶装置株がそろって上げた。会社固有の材料は無く、業界全体の動きと報じられている。"},
+    {"ticker": "CLS", "direction": "up", "comment": "ハイテク株全体の上昇に連れて上げ、同業の受託製造Jabilが2027年度見通しを引き上げたことも追い風となった。会社固有の材料は報じられていない。"},
+    {"ticker": "NVDA", "direction": "up", "comment": "前日の年初来安値から反発したが、上げ幅は半導体全体を下回った。ニューヨーク州司法長官が同社の調査を始め、カリフォルニア州も召喚状を出したと報じられ、Huang氏の復帰をめぐる議会の追及が重しとして残る。"}
+  ],
+  "sector_notes": [
+    {"sector": "semi", "note": "米中首脳の半導体協力報道とAppleのMicron向け契約で、AMD・Arm・メモリー・AI接続チップまで全面高となった。中国側は協力の中身を示しておらず、12/17のLutnick商務長官の上院証言で輸出規制の方針が裏づけられるかが反発の持続を決める。"},
+    {"sector": "equip", "note": "Lam Research・Applied Materials・ASMLが半導体高に連れて上げ、中国向け出荷の回復期待が買いを呼んだ。東京では東京エレクトロンが上げた一方、信越化学は小安かった。"},
+    {"sector": "edge", "note": "ハイテク反発の中でFastly・Palo Altoが上げ、Cloudflare・Akamaiなど他の銘柄も小幅高だった。いずれも当日の個別材料は報じられておらず、前日のCloudflareの大型契約後の買いが続いた形。"},
+    {"sector": "dcinfra", "note": "Celestica・Dell・Super Micro・Vertiv・Arista・Lumentumが軒並み上げ、AIインフラの売りが一服した。同業Jabilの見通し引き上げとOracle決算後の設備投資への安心感が支えと報じられている。"},
+    {"sector": "hyper", "note": "CoreWeaveが投資適格の融資で急伸し、Nebiusも同じ資金調達の型が使えるとの見方で上げた。Microsoft・Amazonは横ばいで、大型クラウドに買いは広がらなかった。"},
+    {"sector": "power", "note": "GE Vernova・Bloom Energyなどデータセンター向け電力設備株がAIインフラの買い戻しに連れて上げた。個別の材料は確認していない。"},
+    {"sector": "saas", "note": "Salesforce・ServiceNowが続落し、半導体に資金が向かう中でAIによる置き換え懸念を抱える業務ソフトは戻りから取り残された。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "NET", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "FSLY", "note": "個別の材料は報じられていない", "source": ""},
+    {"ticker": "PANW", "note": "個別の材料は報じられていない", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Amkor Technology", "ticker": "AMKR", "sector": "equip", "reason": "AppleがMicronと米国でのメモリー製造に85億ドルの契約を結び、自社チップの供給網の米国回帰を進めている。Appleを最初の顧客としてアリゾナに先端パッケージング工場を建設中の同社が、米国内の後工程の受け皿として受注に表れるかを確認したい。"},
+    {"name": "KLA", "ticker": "KLAC", "sector": "equip", "reason": "米中首脳が半導体分野での協力に合意したとの報道で製造装置株が上げた。売上に占める中国向けの比率が高い検査装置大手として、12/17のLutnick商務長官の証言で輸出規制の緩和が示されるかどうかに最も敏感に反応する銘柄の一つ。"}
+  ],
+  "watch_next": [
+    "12/17引け後のMicron決算で、会社見通しの売上約615億ドル・粗利率約86%を達成し、12-2月期もHBM・DRAMの値上がりが続くと示すか",
+    "12/17のLutnick商務長官の上院証言で、米中の半導体協力の中身と対中輸出規制の緩和、NVIDIAのチップ流出問題にどう触れるか",
+    "NVIDIAをめぐるニューヨーク州司法長官の調査とカリフォルニア州の召喚状の範囲、議会によるHuang氏復帰の追及の続報",
+    "12/18の日銀会合と米国のトリプルウィッチング、12/21寄り前のNasdaq-100入れ替えでCoreWeaveなど除外銘柄の需給がどう動くか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}

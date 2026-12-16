@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:02:18+09:00",
+ "updated": "2026-12-17T07:02:19+09:00",
  "rule": {
   "hit_pct": 1.0,
   "benchmark": "watchlist equal-weight",
@@ -10,17 +10,17 @@
   }
  },
  "summary": {
-  "closed": 13,
+  "closed": 14,
   "hit": 5,
   "miss": 8,
-  "flat": 0,
+  "flat": 1,
   "withdrawn": 9,
   "hit_rate": 38.5,
-  "strict_hit_rate": 38.5,
-  "avg_signed_ret": -8.12,
-  "avg_excess": -4.76,
-  "beat_bench_rate": 23.1,
-  "open": 9,
+  "strict_hit_rate": 35.7,
+  "avg_signed_ret": -7.53,
+  "avg_excess": -4.69,
+  "beat_bench_rate": 21.4,
+  "open": 8,
   "by_stance": {
    "bull": {
     "closed": 6,
@@ -35,31 +35,31 @@
     "beat_bench_rate": 16.7
    },
    "bear": {
-    "closed": 7,
+    "closed": 8,
     "hit": 4,
     "miss": 3,
-    "flat": 0,
+    "flat": 1,
     "withdrawn": 4,
     "hit_rate": 57.1,
-    "strict_hit_rate": 57.1,
-    "avg_signed_ret": -4.05,
-    "avg_excess": -4.85,
-    "beat_bench_rate": 28.6
+    "strict_hit_rate": 50.0,
+    "avg_signed_ret": -3.53,
+    "avg_excess": -4.71,
+    "beat_bench_rate": 25.0
    }
   },
   "by_tier": {
    "short": {
-    "closed": 7,
+    "closed": 8,
     "hit": 4,
     "miss": 3,
-    "flat": 0,
+    "flat": 1,
     "withdrawn": 3,
     "hit_rate": 57.1,
-    "strict_hit_rate": 57.1,
-    "avg_signed_ret": -3.89,
-    "avg_excess": -1.83,
-    "beat_bench_rate": 28.6,
-    "open": 3
+    "strict_hit_rate": 50.0,
+    "avg_signed_ret": -3.39,
+    "avg_excess": -2.06,
+    "beat_bench_rate": 25.0,
+    "open": 2
    },
    "mid": {
     "closed": 3,
@@ -72,7 +72,7 @@
     "avg_signed_ret": 0.36,
     "avg_excess": 0.43,
     "beat_bench_rate": 33.3,
-    "open": 2
+    "open": 3
    },
    "long": {
     "closed": 3,
@@ -90,16 +90,16 @@
   },
   "by_horizon": {
    "10": {
-    "closed": 7,
+    "closed": 8,
     "hit": 4,
     "miss": 3,
-    "flat": 0,
+    "flat": 1,
     "withdrawn": 3,
     "hit_rate": 57.1,
-    "strict_hit_rate": 57.1,
-    "avg_signed_ret": -3.89,
-    "avg_excess": -1.83,
-    "beat_bench_rate": 28.6
+    "strict_hit_rate": 50.0,
+    "avg_signed_ret": -3.39,
+    "avg_excess": -2.06,
+    "beat_bench_rate": 25.0
    },
    "20": {
     "closed": 1,
@@ -140,16 +140,16 @@
   },
   "by_confidence": {
    "1": {
-    "closed": 12,
+    "closed": 13,
     "hit": 5,
     "miss": 7,
-    "flat": 0,
+    "flat": 1,
     "withdrawn": 8,
     "hit_rate": 41.7,
-    "strict_hit_rate": 41.7,
-    "avg_signed_ret": -7.03,
-    "avg_excess": -3.78,
-    "beat_bench_rate": 25.0
+    "strict_hit_rate": 38.5,
+    "avg_signed_ret": -6.48,
+    "avg_excess": -3.77,
+    "beat_bench_rate": 23.1
    },
    "2": {
     "closed": 1,
@@ -177,16 +177,16 @@
    }
   },
   "last_30d": {
-   "closed": 9,
+   "closed": 10,
    "hit": 5,
    "miss": 4,
-   "flat": 0,
+   "flat": 1,
    "withdrawn": 5,
    "hit_rate": 55.6,
-   "strict_hit_rate": 55.6,
-   "avg_signed_ret": -3.97,
-   "avg_excess": -1.64,
-   "beat_bench_rate": 33.3
+   "strict_hit_rate": 50.0,
+   "avg_signed_ret": -3.57,
+   "avg_excess": -1.84,
+   "beat_bench_rate": 30.0
   }
  },
  "history": [
@@ -585,6 +585,15 @@
    "avg_excess": -4.76,
    "beat_bench_rate": 23.1,
    "open": 9
+  },
+  {
+   "date": "2026-12-17",
+   "closed": 14,
+   "hit_rate": 38.5,
+   "strict_hit_rate": 35.7,
+   "avg_excess": -4.69,
+   "beat_bench_rate": 21.4,
+   "open": 8
   }
  ]
 }
