@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-18",
+  "kind": "daily",
+  "headline": "Lutnick証言が中国流出問題を広げずNVIDIAが急伸、半導体・AIインフラが全面高　Micronは予想超えの決算も時間外で反落",
+  "market_summary": "12/17の米国市場は、Lutnick商務長官の上院証言がNVIDIA製チップの中国流出問題を深めなかったと受け止められ、半導体を中心にハイテク株が大きく上げた。前日の米中首脳の半導体協力報道に加え、NVIDIAがクラウド事業者と収益を分け合う新たな販売モデルを検討しているとのBloombergの報道が買いを広げ、市場は年末の上昇相場が早めに来たと見ている。業界別では半導体・製造装置・データセンター機器・ネオクラウドが全面高となり、東京でもソフトバンクグループ・アドバンテストが大きく上げた一方、Spotifyは逆行安だった。引け後のMicron決算は売上・見通しとも予想を上回ったが、決算前の急騰で期待が織り込まれており時間外で売られた。core 3社では、NVIDIAが年初来安値からの戻りを広げ、Cloudflareは大型契約後の買いが続き、Akamaiは小幅高だった。",
+  "movers": [
+    {"ticker": "NVDA", "direction": "up", "comment": "Lutnick商務長官が上院でHuang氏の国家安全保障上の問題を「知る限り無い」と述べ、流出疑惑の拡大が避けられたと受け止められた。クラウド事業者に複数年のVera Rubin利用を約束させ収益を分け合うモデルの検討報道も加わり、大幅高となった。"},
+    {"ticker": "CRDO", "direction": "up", "comment": "NVIDIA急伸に連れてAI接続チップが買われ、データセンター建設の後ずれ懸念で売られた分を取り戻した。会社固有の材料は報じられていない。"},
+    {"ticker": "ALAB", "direction": "up", "comment": "Credoとともに、売り込まれていたAIネットワーク部品株の買い戻しが続いた。会社固有の材料は報じられていない。"},
+    {"ticker": "MU", "direction": "up", "comment": "決算を前に通常取引で続伸した。引け後の9-11月期決算は売上・利益とも会社見通しと市場予想を上回り、12-2月期の売上見通しも上積みしたが、2日間の急騰で期待が先行しており時間外で反落した。"},
+    {"ticker": "LITE", "direction": "up", "comment": "AIインフラの買い戻しで光部品株が上げた。会社固有の材料は報じられていない。"},
+    {"ticker": "9984.T", "direction": "up", "comment": "12/17の東京市場で、前日の米国での半導体反発と米中協力報道を受けてAI関連の代表銘柄として買われた。会社固有の材料は報じられていない。"},
+    {"ticker": "ASTS", "direction": "up", "comment": "リスク選好の回復で宇宙株が上げる中、上げが目立った。会社固有の材料は確認できていない。"},
+    {"ticker": "SPOT", "direction": "down", "comment": "ハイテク全面高の中で逆行安となり、5日続落となった。会社固有の材料は確認できていない。"}
+  ],
+  "sector_notes": [
+    {"sector": "semi", "note": "Lutnick証言とNVIDIAの新販売モデル報道で、NVIDIA・AMD・Arm・Marvell・AI接続チップがそろって大きく上げた。Micronの時間外の反落が12/18の通常取引でメモリー株の利益確定を呼ぶかが次の焦点。"},
+    {"sector": "equip", "note": "Lam Research・Applied Materials・ASMLが半導体高に連れて上げ、東京でもアドバンテストが大きく上げた。Micronが12-2月期も増収見通しを示し、HBM向けの設備・検査需要の継続が裏づけられた。"},
+    {"sector": "edge", "note": "Cloudflareが大型契約後の買いで続伸し、Fortinet・Zscaler・CrowdStrikeもハイテク高に連れて上げた。いずれも当日の個別材料は報じられていない。"},
+    {"sector": "dcinfra", "note": "Super Micro・Lumentum・Western Digital・Dellが大きく上げ、Aristaは52週高値を更新した。NVIDIAの販売モデル報道でサーバー・ネットワーク需要の先行きへの安心感が広がったと市場は見ている。"},
+    {"sector": "hyper", "note": "CoreWeave・Nebiusが前日に続いて上げ、Oracle・Alphabetも買われた。NVIDIAがクラウド事業者に複数年の利用約束を求める販売モデルの報道は、ネオクラウドの調達条件に響く材料として注目される。"},
+    {"sector": "power", "note": "Bloom Energy・Constellation Energy・GE Vernovaがデータセンター向け電力の買い戻しで上げた。個別の材料は確認していない。"},
+    {"sector": "saas", "note": "Datadog・Palantirが大きく上げ、ServiceNowも反発したが、Salesforce・Adobeは小幅高にとどまった。"},
+    {"sector": "space", "note": "AST SpaceMobile・Intuitive Machinesを中心に宇宙株がリスク選好の回復で上げた。個別の材料は確認できていない。"}
+  ],
+  "focus_notes": [
+    {"ticker": "NET", "note": "12/17の取引で続伸したが、当日の個別の材料は報じられていない。12/15に発表した米国のAI研究所との7年・86億ドル超の契約後の買いとハイテク全面高が重なった形。", "source": ""},
+    {"ticker": "AKAM", "note": "個別の材料は報じられていない", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Teradyne", "ticker": "TER", "sector": "equip", "reason": "Micronが9-11月期決算で12-2月期も増収見通しを示し、HBMの供給逼迫が続くと報じられた。同日にアドバンテストが東京で大きく上げており、メモリー・AI半導体の検査装置でアドバンテストと競う米国勢として受注への波及を確認したい。"},
+    {"name": "IREN", "ticker": "IREN", "sector": "hyper", "reason": "NVIDIAがクラウド事業者に複数年のVera Rubin利用を約束させ収益を分け合うモデルを検討しているとBloombergが報じ、CoreWeave・Nebiusが続伸した。自前の電力・用地を持つ新興AIクラウドとして、新モデルが調達負担を軽くするか重くするかを見極めたい。"}
+  ],
+  "watch_next": [
+    "12/18の通常取引でMicronの時間外の反落が続くか、Sandisk・SK hynixなどメモリー株に利益確定が広がるか",
+    "12/18の日銀会合の結果と米国のトリプルウィッチングで、急反発した半導体株の需給がどう動くか",
+    "中国流出が疑われるMegaspeedをめぐる商務省・司法省の対応と、NVIDIAをめぐるニューヨーク州司法長官の調査の続報",
+    "12/21寄り前のNasdaq-100入れ替えと、NVIDIAの新販売モデルに対するクラウド各社の反応"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
