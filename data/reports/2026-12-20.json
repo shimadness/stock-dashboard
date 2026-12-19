@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-20",
+  "kind": "weekly",
+  "headline": "今週の振り返り：Oracle決算・米中の半導体協力報道・Lutnick証言でAIインフラ株が3週ぶりに大きく反発、CoreWeave・Astera Labsが勝ち組　Cloudflareは86億ドル契約で週間2割高、Micronは決算後に失速",
+  "market_summary": "今週の米国市場は、週初に11月PPIのコア上振れで1月の追加利上げ観測が強まって売られたが、12/14引け後のOracle決算でAI投資の資金繰り不安が和らぎ、12/16の米中首脳の半導体協力報道とAppleのMicron向け契約、12/17のLutnick商務長官の上院証言がNVIDIA製チップの中国流出問題を広げなかったことで半導体を中心に大きく買い戻され、主要指数は2週続落から反発した。業界別では、前週に売られたネオクラウド・データセンター機器・電力・Arm・Astera Labsなど借入と設備投資に依存する銘柄ほど戻りが大きく、セキュリティ株は12/18にAIを使った攻撃の増加と耐量子暗号への移行要請を理由に全面高となった。一方、12/18はMicronが決算後に売られてSandisk・Western Digitalにも売りが広がり、SalesforceやAlibabaなど中国株・既存ソフトウェアの一部は週間で下げた。core 3社では、Cloudflareが米国のAI研究所との過去最大の契約で週間の勝ち組となり、Akamaiは12/18の格下げをこなしてセキュリティ株とともに上げ、NVIDIAは年初来安値から2日で大きく戻した。",
+  "movers": [
+    {"ticker": "CRWV", "direction": "up", "comment": "12/14に投資適格の43億ドルの融資枠を確保して借入不安が和らぎ、週を通じて買い戻された。12/21寄り前にNasdaq-100から外れることが12/11に発表されている。"},
+    {"ticker": "ORCL", "direction": "up", "comment": "12/14引け後の決算で売上・利益が予想を上回り、フリーキャッシュフローの改善見通しと2030年度まで追加調達しない方針を示して、前週までの資金繰り不安による売りが巻き戻された。"},
+    {"ticker": "NET", "direction": "up", "comment": "12/14に米国のAI研究所と7年・86億ドル超の契約を発表して10-12月期と通期の売上見通しを引き上げ、12/18のセキュリティ株高でも買われた。"},
+    {"ticker": "NVDA", "direction": "up", "comment": "週初に年初来安値を更新したが、米中の半導体協力報道とLutnick証言が中国流出問題を深めなかったとの受け止め、クラウド事業者と収益を分け合う販売モデルの検討報道で大きく戻した。"},
+    {"ticker": "AVGO", "direction": "up", "comment": "前週の好決算に続き、週後半の米中の半導体協力報道とLutnick証言による半導体の全面高に乗って上げた。"},
+    {"ticker": "MU", "direction": "down", "comment": "決算前の急騰で週間ではまだ上げているが、12/17引け後の決算で12-2月期の見通しが市場予想をわずかに上回るにとどまったと受け止められ、12/18に大きく売られた。"},
+    {"ticker": "CRM", "direction": "down", "comment": "ソフトウェアの中で買い戻しから取り残された。今週の会社固有の材料は確認できていない。"},
+    {"ticker": "SPOT", "direction": "down", "comment": "ハイテク全面高となった12/17に逆行安となり、週間でも下げた。個別の材料は確認できていない。"}
+  ],
+  "sector_notes": [
+    {"sector": "semi", "note": "米中の半導体協力報道とLutnick証言で週央に急反発し、Astera Labs・Arm・AMDなど前週までに大きく売られた銘柄ほど戻った。週末はMicron決算後の売りでSandisk・Credo・Micronが下げ、メモリーから他の半導体へ資金が移った。"},
+    {"sector": "edge", "note": "Cloudflareが大型契約で週を通じて買われ、12/18はAIを使った攻撃の増加と耐量子暗号への移行要請を理由にFastly・Zscaler・CrowdStrike・Fortinet・Okta・Akamaiまで全面高となった。Palo Altoは上場来高値を更新し、前週の利益確定売りをほぼ取り戻した。"},
+    {"sector": "dcinfra", "note": "Oracle決算とCoreWeaveの融資で借入依存の設備投資が続くとの見方が戻り、Super Micro・Celestica・Lumentum・Dell・Aristaが大きく反発した。Western Digitalは12/18にMicron決算後の売りに巻き込まれた。"},
+    {"sector": "hyper", "note": "CoreWeave・Nebius・Oracleなど資金繰りを不安視されていた銘柄が大きく戻った一方、Alibaba・Tencentは米国のAI相場の反発に乗れず週間で下げた。"},
+    {"sector": "power", "note": "Constellation Energy・Bloom Energy・GE VernovaなどAI電力株が前週の下げを取り戻し、Vistraも買い戻された。"},
+    {"sector": "saas", "note": "DatadogとPalantirが買われた一方、Salesforce・Adobeは週間で下げ、AIで伸びる銘柄と置き換えを懸念される既存ソフトウェアの差が続いた。"},
+    {"sector": "space", "note": "12/18にIntuitive Machines・BlackSky・AST SpaceMobile・Planet Labsが大きく上げて週間でも上げた。当日の個別の理由は確認できていない。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "12/18にKeyBancがクラウドインフラ事業の長期見通しと大型AIクラウド契約の採算を理由にOverweightからSector Weightへ格下げしたが、セキュリティ株高に乗って上げた。週の前半は小動きで、週間の上げはほぼ12/18の分による。", "source": "https://www.gurufocus.com/news/9264652/akam-rises-5-despite-keybanc-downgrade-to-sector-weight"},
+    {"ticker": "NET", "note": "12/14に米国のAI研究所と7年・86億ドル超の契約（専用CPU基盤79億ドル・前払いのサービス利用7.5億ドル超）を発表し、10-12月期と通期の売上見通しを引き上げた。約23億ドルの設備投資は借入・増資なしに手元資金で賄う。", "source": "https://finance.yahoo.com/markets/stocks/article/cloudflare-stock-jumps-after-landing-an-86b-ai-deal-its-biggest-ever-154118466.html"},
+    {"ticker": "FSLY", "note": "週間で大きく上げたが、12/18のセキュリティ株全面高以外の個別の材料は報じられていない。", "source": ""},
+    {"ticker": "OKTA", "note": "個別の材料は報じられていない", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Anthropic", "ticker": "ANT", "sector": "hyper", "reason": "12/15に最初の大型ロックアップが解除された日に上場来高値で引け、12/21寄り前にCoreWeaveに代わってNasdaq-100へ採用される。指数採用後の需給と、ロックアップ解除後の売りが出るかが、AI開発会社への資金の向きを測る目安になる。"}
+  ],
+  "watch_next": [
+    "12/21寄り前のNasdaq-100入れ替えで、外れるCoreWeaveと採用されるAnthropicの需給がどう動くか",
+    "12/23の11月PCE・7-9月期GDP確報で、1月の追加利上げ観測と長期金利がどう動くか",
+    "Micron決算後のメモリー株の売りが祝日前の薄商いでも続くか、SK hynix・Samsungに波及するか",
+    "12/18に急騰したセキュリティ株が利益確定に押されるか、AkamaiでKeyBancが指摘した大型AI契約の採算への懸念がCloudflareにも向くか"
+  ],
+  "ai_review": "今週判定が出たのは4件で、的中2・外れ1・横ばい1。中期弱気のOracle（12/15撤回）は株価が大きく下げて的中となったが、撤回のきっかけは決算でフリーキャッシュフローの改善見通しが示されたことで、資金繰りが悪化し続けるという機構は決算で否定されており、下げの大半はNscaleの建設停止報道など業界全体の売りによる。短期強気のBroadcom（12/19判定）は決算での逆行高に加え、米中の半導体協力報道とLutnick証言による業界全体の急反発に乗った分が大きく、決算の読みだけで取れた成績ではない。中期弱気のVistra（12/19撤回）はテキサス州のデータセンター規制案を材料にしたが、具体化の日付を確かめずに中期に置き、AI電力株の買い戻しで撤回条件に触れて外れた。短期弱気のAstera Labs（12/17判定）は期限直前の半導体反発で基準値に戻り横ばいとなり、業界全体の反発を見落とした。",
+  "data_quality": "ok"
+}
