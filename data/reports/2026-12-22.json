@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-22",
+  "kind": "daily",
+  "headline": "下院が輸出管理近代化法を可決し装置株とAstera Labsが下落、Nebiusは格下げで続落　VistraはAmazonと原発契約で急伸、AST SpaceMobileは米通信3社の提携先に選ばれ急騰",
+  "market_summary": "12/21の米国市場は主要指数がそろって続伸し、S&P500は11業種中10業種が上げた。一方で上院に続き下院が輸出管理近代化法を可決し、先端AIチップと半導体製造装置の対中規制強化が大統領署名を待つ段階に入ったため、装置株とAstera Labsなど半導体の一部が売られ、Nasdaq-100の伸びは小さかった。Nasdaq-100入りしたAnthropicは初日に下げ、除外されたCoreWeaveも前場の上げを失い、CantorのNebius格下げでネオクラウドが反落した。東京市場は政府の防衛産業戦略の決定で三菱重工など防衛関連が買われ、ソフトバンクGはOpenAIの早期上場観測で大幅高となった。core 3社はCloudflareが86億ドル契約を材料に上場来高値を更新し、NVIDIAとAkamaiは小動き。",
+  "movers": [
+    {"ticker": "NET", "direction": "up", "comment": "12/14発表の86億ドルのAI契約と見通し引き上げを受けた証券各社の目標株価引き上げが続き、上場来高値を更新した。"},
+    {"ticker": "VST", "direction": "up", "comment": "Amazonとビーバーバレー原発の既存出力を20年間供給する契約を結び、X-energyと小型炉12基の共同開発でも合意した。"},
+    {"ticker": "ASTS", "direction": "up", "comment": "AT&T・T-Mobile・Verizonの合弁が、圏外地域を補う衛星直接通信の最初の提携先に同社を選んだ。商用サービスは2027年開始予定で、許認可と打ち上げが前提。"},
+    {"ticker": "7011.T", "direction": "up", "comment": "政府が防衛産業戦略と防衛産業基盤戦略を決定し、国内防衛メーカーへの財政支援への期待から5日続伸した。"},
+    {"ticker": "9984.T", "direction": "up", "comment": "米国でのAnthropic株の上場後の上昇と、投資先OpenAIの早期上場観測を手掛かりに買われ、日経平均の上げを主導した。"},
+    {"ticker": "ALAB", "direction": "down", "comment": "下院が輸出管理近代化法を可決し、AI関連チップの対中規制強化への警戒から3日続伸の後に売られた。"},
+    {"ticker": "NBIS", "direction": "down", "comment": "Cantor Fitzgeraldがデータセンターの容量確保の遅れを理由に中立へ格下げし、ネオクラウド株全体が反落した。"},
+    {"ticker": "AMAT", "direction": "down", "comment": "輸出管理近代化法に半導体製造装置の対中規制強化が含まれ、Lam Research・KLAとともに装置株が売られた。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "Cloudflareが大型AI契約の評価で単独高。ほかは前週の急騰後の小動きで、Fastlyは利益確定に押された。"},
+    {"sector": "equip", "note": "輸出管理近代化法が装置の対中規制強化と国外拠点経由の利用制限を含み、米装置株が下落。東京の装置株は米国の採決前で影響は限定的だった。"},
+    {"sector": "hyper", "note": "Nebiusの格下げとCoreWeaveのNasdaq-100除外でネオクラウドが反落。法案はGPUクラウドに顧客の先の利用者の確認も求めるとの報道で、規制負担も意識された。"},
+    {"sector": "power", "note": "VistraとAmazonの原発契約でAI向け電力の長期契約の価値が再確認され、Constellationも上げた。東京は防衛戦略の決定で三菱重工・日立が買われた。"},
+    {"sector": "space", "note": "AST SpaceMobileが米通信3社の提携先に選ばれ急騰し、Planet・BlackSkyも上げた。東京ではQPS研究所・スカパーJSAT・Synspective・アストロスケールが急伸したが、個別の材料は確認できていない。"},
+    {"sector": "semi", "note": "法案可決でAstera Labsなどが売られたが、NVIDIAは会社見通しが中国向けデータセンター売上をゼロと置いており、業績への直接の影響は限られると市場は見ている。"}
+  ],
+  "focus_notes": [
+    {"ticker": "NET", "note": "12/21に上場来高値を更新した。12/14の86億ドル契約に対しJefferiesの買い格上げなど証券各社の評価引き上げが続き、12/20には耐量子暗号の対応を2027年1-3月期に前倒しすると報じられた。", "source": "https://ca.investing.com/news/stock-market-news/why-is-cloudflare-stock-rallying-today-93CH-5024299"},
+    {"ticker": "AKAM", "note": "小動き", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "X-Energy", "ticker": "XE", "sector": "power", "reason": "12/21にVistra・Amazonとビーバーバレー原発での小型炉12基の共同開発で合意し、Amazonと進める5GW超の原発計画の3件目となった。AI向け電力の受け手として、炉の許認可と資金の確保の進み具合を見る価値がある。"}
+  ],
+  "watch_next": [
+    "輸出管理近代化法への大統領の署名時期と、装置規制・遠隔利用規制の施行日程が装置株とネオクラウドにどう響くか",
+    "12/22の消費者信頼感とPaychex決算での中小企業の雇用動向",
+    "12/23朝の11月PCE・7-9月期GDP確報・耐久財受注で、1月の追加利上げ観測と長期金利がどう動くか",
+    "12/24の短縮取引・12/25休場の薄商いで、上場来高値のCloudflareや急騰したAST SpaceMobileに利益確定が出るか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
