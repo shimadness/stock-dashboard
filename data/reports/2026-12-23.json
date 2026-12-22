@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-23",
+  "kind": "daily",
+  "headline": "輸出管理近代化法が議会を通過し半導体・AIインフラが全面安、MarvellとLumentumが急落　S&PがNVIDIAの信用格付けを引き下げ、セキュリティ株は5日続伸の後に一服",
+  "market_summary": "12/22の米国市場は、下院が前日に輸出管理近代化法を可決して大統領署名を待つ段階に入ったことを受け、半導体が売りを主導しナスダックが下げた。ダウは小幅安にとどまり、ホルムズ海峡での船舶攻撃による原油高でエネルギー株が上げ、法案で恩恵が見込まれるレアアース株も買われた。半導体・装置に加え、データセンター経由の対中遠隔利用の抜け道を塞ぐ条項でネオクラウドや電源・光部品が売られた。core 3社はNVIDIAがS&Pの格下げも重なり大きく下げ、Cloudflareは5日続伸の後の利益確定で反落、Akamaiは小動きだった。",
+  "movers": [
+    {"ticker": "MRVL", "direction": "down", "comment": "輸出管理法の可決を受けた半導体売りで下げが目立ち、自社株で支払うLumentum買収の価値も目減りした。中国当局の承認が残っており、中国商務省の対抗措置表明が案件の最大のリスクとの報道。"},
+    {"ticker": "LITE", "direction": "down", "comment": "同社のレーザーは法案の対象外だが、Marvellが1株あたりMarvell株4.5株で買収する条件のため、Marvellの下落にそのまま連動した。"},
+    {"ticker": "NVDA", "direction": "down", "comment": "法案可決による対中規制強化に加え、S&P Globalが輸出管理違反の可能性と経営監督を理由に長期信用格付けをAA-へ引き下げた。"},
+    {"ticker": "ALAB", "direction": "down", "comment": "前日に続き輸出管理法への警戒で売られ、Teradyne・Monolithic Powerなどとともに下げた。"},
+    {"ticker": "LRCX", "direction": "down", "comment": "法案が中国向け主要装置の販売に許可を義務づけ、事実上の不許可を前提とするため、装置株の中で下げが大きかった。"},
+    {"ticker": "VRT", "direction": "down", "comment": "中国企業による米国AIデータセンターの遠隔利用の抜け道を塞ぐ動きで、Eatonなどデータセンター電源株が売られた。"},
+    {"ticker": "186A.T", "direction": "up", "comment": "東京の宇宙株が続伸する中で急伸したが、個別の材料は確認できていない。12/11には民間向け寿命延長衛星の受注時期が2027年2〜4月にずれ込む見通しを示していた。"},
+    {"ticker": "LUNR", "direction": "down", "comment": "米国の宇宙株がそろって下げる中で下げが大きかったが、個別の材料は報じられていない。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "5日続いたサイバー株の上げの後に利益確定が出て、Cloudflareが反落、Okta・Zscaler・CrowdStrikeも小幅安。Fortinet・Oktaは小動きで、輸出管理法の影響は限定的だった。"},
+    {"sector": "semi", "note": "輸出管理近代化法が最先端AIチップの対中許可を禁じ、密輸対策も強めるため、NVIDIA・AMD・Marvell・Astera Labs・Credoなど幅広く売られた。SK hynix・Samsungも東京・ソウルの取引で追随した。"},
+    {"sector": "equip", "note": "米国製の主要装置の中国向け販売に許可が必要となり、同盟国にも同様の規制を求める内容で、Lam Research・Applied Materials・ASMLが下落。東京エレクトロン・アドバンテストも連れ安した。"},
+    {"sector": "dcinfra", "note": "データセンター経由の対中遠隔利用規制で、Vertiv・Celestica・Lumentum・Western Digitalなどハードウェア全般に売りが広がった。"},
+    {"sector": "hyper", "note": "遠隔利用規制がGPUクラウドの顧客確認の負担を増やすとの見方で、Nebius・CoreWeaveが続落。Amazon・Metaは小幅高で大手は持ちこたえた。"},
+    {"sector": "space", "note": "米国のRocket Lab・AST SpaceMobile・Planet・Intuitive Machinesがそろって下げ、東京ではアストロスケール・Synspective・QPS研究所が続伸と日米で方向が分かれた。いずれも個別の材料は確認できていない。"}
+  ],
+  "focus_notes": [
+    {"ticker": "NET", "note": "12/22は5日続伸したサイバー株の一服で反落した。新たな悪材料は報じられておらず、12/14の86億ドル契約後の上げの利益確定と市場は見ている。", "source": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html"},
+    {"ticker": "AKAM", "note": "小動き", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "Cadence Design Systems", "ticker": "CDNS", "sector": "semi", "reason": "輸出管理法の可決を受けた12/22の半導体売りで2020年3月以来の大幅安となった。CNBCは個別の原因を示しておらず、1月の決算で中国向け設計ソフト売上と見通しへの影響を確認する価値がある。"},
+    {"name": "MP Materials", "ticker": "MP", "sector": "レアアース", "reason": "輸出管理法の可決と、国防総省による中国産磁石の調達制限強化への期待で12/22に急伸した。米中の対抗措置が強まるほど国内のレアアース・磁石供給の価値が意識される。"}
+  ],
+  "watch_next": [
+    "12/23朝の11月PCE・7-9月期GDP確報・耐久財受注で1月の追加利上げ観測がどう動くか（CRWVの弱気見解の撤回条件にも関わる）",
+    "輸出管理近代化法への大統領署名の時期と、中国商務省が予告した対抗措置の中身",
+    "Marvell・Lumentum買収に対する中国当局の承認の行方",
+    "12/24短縮取引・12/25休場の薄商いで、半導体の下げが続くか買い戻されるか"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}
