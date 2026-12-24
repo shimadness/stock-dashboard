@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-25",
+  "kind": "daily",
+  "headline": "米中が貿易休戦を6カ月延長、クリスマスイブの短縮取引で主要指数そろって上昇　ソフトウェア・大手クラウドが主導し、半導体は戻りが鈍い",
+  "market_summary": "12/24の米国市場は午後1時までの短縮取引で、米中が貿易休戦を6カ月延長したことと大型ハイテク株の上げを支えに主要指数がそろって上昇し、S&P 500は11月中旬以来の高値で引けた。売買高は直近平均の6割弱と薄く、変動性指数は2カ月ぶりの低水準まで下がった。業種ではServiceNow・Workday・Adobeなど売られてきたソフトウェアと、Microsoft・Alphabetなど大手クラウドが買われた一方、半導体はCredo・Marvell・Astera Labsなど通信・接続系が売られ、フィラデルフィア半導体指数は週間で下げた。core 3社はNVIDIAが小幅高、AkamaiとCloudflareは小動きだった。12/25の米国市場は休場で、再開は12/28。",
+  "movers": [
+    {"ticker": "NOW", "direction": "up", "comment": "11月以降売られてきたソフトウェア株の買い戻しで、Workday・Adobeとともに上げを主導した。個別の新材料は報じられていない。"},
+    {"ticker": "WDAY", "direction": "up", "comment": "ソフトウェア株全体の戻りに乗って上げた。個別の材料は報じられていない。"},
+    {"ticker": "CRDO", "direction": "down", "comment": "週を通じて売られたAI向け接続半導体の流れが続き、短縮取引でも戻らなかった。個別の材料は報じられていない。"},
+    {"ticker": "MRVL", "direction": "down", "comment": "12/24の米国市場で目立って下げた半導体の一つと報じられた。輸出管理法への署名が未定で、半導体株の値動きの荒さが続いた。"},
+    {"ticker": "ALAB", "direction": "down", "comment": "Credoとともに接続系半導体が売られ、週間でも大きく下げた。個別の材料は報じられていない。"},
+    {"ticker": "3778.T", "direction": "up", "comment": "12/24の東京市場で、国内のAIデータセンター関連として買われた。個別の材料は確認できていない。"},
+    {"ticker": "CRWV", "direction": "up", "comment": "前日の大型投資発表と投資家の買い戻し表明を受けた上げが続き、週間でも大きく上げた。新たな材料は報じられていない。"},
+    {"ticker": "186A.T", "direction": "down", "comment": "週間で急騰した後の利益確定売りで反落した。値幅の基準に届かず理由は調べていない。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "小動き。週間ではFortinet・Cloudflare・Oktaなど業界全体が大きく上げており、短縮取引では利益確定売りも目立たなかった。"},
+    {"sector": "semi", "note": "NVIDIAは小幅高だったが、Credo・Marvell・Astera Labs・Micronなど接続・メモリー系が売られ、週間でも半導体指数は下げた。輸出管理法の署名の有無と中国の対抗措置が重しとして残る。"},
+    {"sector": "saas", "note": "ServiceNow・Workday・Adobe・Salesforceがそろって上げ、業界全体が同方向に戻した。11月以降のAI代替懸念による売りの巻き戻しと市場は見ている。"},
+    {"sector": "hyper", "note": "Microsoft・Alphabet・Metaなど大型株が上げ、通信サービス業種が業種別の首位となった。米中の休戦延長が大型株の買いを支えた。"},
+    {"sector": "equip", "note": "米国のApplied Materials・Lam Research・ASMLは小幅安だった一方、12/24の東京市場では東京エレクトロンが反発し、前日の装置株売りは一服した。"}
+  ],
+  "focus_notes": [
+    {"ticker": "NET", "note": "小動き", "source": ""},
+    {"ticker": "AKAM", "note": "小動き", "source": ""}
+  ],
+  "suggestions": [
+    {"name": "NXP Semiconductors", "ticker": "NXPI", "sector": "semi", "reason": "12/24に米中が貿易休戦を6カ月延長した一方、中国は輸出管理法への対抗措置を検討していると報じられた。中国売上比率の高い車載・産業向け半導体として、関税の先送りと報復リスクのどちらが効くかを測る材料になる。"},
+    {"name": "Texas Instruments", "ticker": "TXN", "sector": "semi", "reason": "アナログ半導体で中国向け売上が大きく、休戦延長の恩恵と中国の報復措置の両方にさらされる。1月下旬の決算で中国需要の見通しが示される前に、AI以外の半導体の地合いを確認する比較対象になる。"}
+  ],
+  "watch_next": [
+    "輸出管理近代化法に大統領が署名するか（LRCXの弱気見解の撤回条件に関わる）と、中国が検討中の対抗措置の中身",
+    "12/28の米国再開後、年末年始のサンタラリー期間に半導体の接続・メモリー系の売りが止まるか",
+    "1月のFOMCで利上げがほぼ織り込まれる中、長期金利の動きが借入依存のCoreWeave・Super Microに響くか",
+    "短期見解（MU・SNDK・CRWV）の期限が年末に相次いで到来し、採点が出る"
+  ],
+  "ai_review": "",
+  "data_quality": "ok"
+}

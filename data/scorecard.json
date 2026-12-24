@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:02:24+09:00",
+ "updated": "2026-12-25T07:02:18+09:00",
  "rule": {
   "hit_pct": 1.0,
   "benchmark": "watchlist equal-weight",
@@ -651,6 +651,15 @@
   },
   {
    "date": "2026-12-24",
+   "closed": 16,
+   "hit_rate": 40.0,
+   "strict_hit_rate": 37.5,
+   "avg_excess": -4.0,
+   "beat_bench_rate": 25.0,
+   "open": 9
+  },
+  {
+   "date": "2026-12-25",
    "closed": 16,
    "hit_rate": 40.0,
    "strict_hit_rate": 37.5,
