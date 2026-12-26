@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-27",
+  "kind": "weekly",
+  "headline": "今週の振り返り：輸出管理近代化法の議会通過で半導体の接続・メモリー・装置株が週間で大きく下落、Astera Labs・Credoが負け組　セキュリティ株とCoreWeave・Vistraが勝ち組、米中の貿易休戦延長で年末は上昇",
+  "market_summary": "今週の米国市場は、12/20〜12/21に議会が輸出管理近代化法を可決したことで半導体・装置株が売られて始まったが、12/23のコアPCE上振れにもかかわらず7-9月期GDPの上方修正で買い戻され、12/24は米中の貿易休戦6カ月延長を受けて主要指数がそろって上昇した。業種では、AI悪用の攻撃増加と耐量子暗号への移行要請、Wells Fargoの目標株価引き上げを受けたセキュリティ株が週間で最も強く、ソフトウェアと大手クラウドも買われた。一方、Micronの決算後の失速と輸出規制の上乗せを受けた接続・メモリー系の半導体と製造装置は週間で大きく下げ、東京でもアドバンテスト・東京エレクトロンが売られた。core 3社はCloudflareがセキュリティ株の買いに乗って週間で上げ、Akamaiも上昇、NVIDIAは12/23のS&P格下げをこなして小幅高で週を終えた。12/25は米国が休場で、取引再開は12/28。",
+  "movers": [
+    {"ticker": "FTNT", "direction": "up", "comment": "12/18にWells Fargoがセキュリティ各社の目標株価を引き上げて先導役となり、12/19のAI悪用攻撃の増加と耐量子暗号の移行要請によるセキュリティ株の全面高が続いた。"},
+    {"ticker": "CRWV", "direction": "up", "comment": "12/21のNasdaq-100除外後も、12/23のハイテク反発と12/24の貿易休戦延長で借入依存のネオクラウドが買い戻された。"},
+    {"ticker": "VST", "direction": "up", "comment": "12/22にAmazonと原子力発電の電力供給契約を結んだことが買われ、AI向け電力株の見直しが続いた。"},
+    {"ticker": "NET", "direction": "up", "comment": "個別の材料は報じられていない。86億ドルのAI契約を受けた前週の急伸の後も、セキュリティ・ソフトウェア株全体の買いに乗った。"},
+    {"ticker": "ALAB", "direction": "down", "comment": "12/22の輸出管理近代化法の下院可決で売られ、12/24も通信・接続系の半導体売りが続いて週間の負け組となった。"},
+    {"ticker": "CRDO", "direction": "down", "comment": "Micronの見通しがメモリー好況の天井を示すとの見方で接続系半導体が売られた流れが続き、輸出規制の上乗せも重なった。"},
+    {"ticker": "MU", "direction": "down", "comment": "12/17の決算は予想を上回ったが見通しの上振れ幅が小さく、決算前の急騰分の利益確定売りが週を通じて続いた。"},
+    {"ticker": "LRCX", "direction": "down", "comment": "輸出管理近代化法に製造装置の対中規制強化が含まれ、中国売上比率の高い装置株として売られた。"}
+  ],
+  "sector_notes": [
+    {"sector": "edge", "note": "週間で全銘柄が上昇し、勝ち組の業種となった。Wells Fargoの目標株価引き上げとAI悪用攻撃・耐量子暗号を材料にFortinetが先導し、CrowdStrike・Zscaler・Palo Alto・Oktaもそろって上げた。12/23に一服した後、12/24は小幅高で週を終えた。"},
+    {"sector": "semi", "note": "Astera Labs・Credo・Marvell・Micron・Sandiskなど接続・メモリー系が週間で大きく下げた。Micronの決算後の失速と輸出管理近代化法の議会通過が重なり、NVIDIAとBroadcomは小幅高にとどまった。"},
+    {"sector": "equip", "note": "Lam Research・Applied Materials・アドバンテスト・東京エレクトロンが週間で大きく下げた。法案は装置の対中規制を同盟国とそろえる条項を含み、日本の装置株にも売りが及んだ。"},
+    {"sector": "hyper", "note": "CoreWeaveが週間で大きく上げた一方、Nebiusは12/22の格下げで続落した。Microsoft・Amazon・Alphabetは年末にかけて買われた。"},
+    {"sector": "power", "note": "VistraがAmazonとの原発契約で上げ、Constellationも追随した。Bloom Energyは週末に売られ週間では横ばいだった。"},
+    {"sector": "space", "note": "国内のアストロスケール・Synspective・スカパーJSATなどが週の前半に急騰し、12/25に反落した。米国ではAST SpaceMobileが12/22に米通信3社の提携先に選ばれ急騰した。国内銘柄の急騰の理由は確認できていない。"},
+    {"sector": "saas", "note": "12/24にServiceNow・Workday・Adobeなど売られてきたソフトウェアが買い戻されたが、週間ではSalesforceとDatadogが小幅安だった。"}
+  ],
+  "focus_notes": [
+    {"ticker": "AKAM", "note": "個別の材料は報じられていない。週間の上げはセキュリティ・ソフトウェア株全体の買いによる。", "source": ""},
+    {"ticker": "NET", "note": "個別の材料は報じられていない。12/23に年次の影響報告書を公表したが株価材料にはなっておらず、週間の上げはセキュリティ株全体の買いによる。", "source": ""},
+    {"ticker": "FTNT", "note": "12/18にWells Fargoがセキュリティ各社の目標株価を引き上げ、同社が当日の上昇を先導したことが今週の上げの起点となった（前週末の材料）。", "source": "https://journalarta.com/en/2026/12/19/fortinet-shares-jump-8-76-as-wells-fargos-outlook-lifts-cybersecurity-stocks/"}
+  ],
+  "suggestions": [
+    {"name": "SentinelOne", "ticker": "S", "sector": "edge", "reason": "Wells Fargoの目標株価引き上げとAI悪用攻撃の増加で今週セキュリティ株が全面高となった。ウォッチリストのCrowdStrikeと同じエンドポイント防御が主力で、大手が買われる中で中堅に買いが広がるかを測る比較対象になる。"},
+    {"name": "Applied Optoelectronics", "ticker": "AAOI", "sector": "dcinfra", "reason": "Micronの見通しを受けてCredoとともに売られたと報じられ、今週もCredo・Astera Labs・Lumentumなど接続・光通信系の下げが続いた。データセンター向け光トランシーバーの需要見通しが年明けに戻るかを見る指標になる。"}
+  ],
+  "watch_next": [
+    "輸出管理近代化法に大統領が署名するか（大統領は署名の意向を示したとの報道がある一方、12/27朝時点で署名は確認できない）。LRCXの弱気見解と日本の装置株の地合いに関わる",
+    "12/28の米国再開後の年末年始の薄商いで、接続・メモリー系の半導体の売りが止まるか。1/1は米国休場",
+    "短期見解のMU（12/28前後）・SNDK・CRWVの期限が相次いで到来し、採点が出る",
+    "東京の大納会（12/30）までの装置株と国内宇宙株の動き"
+  ],
+  "ai_review": "今週（12/21〜12/27）に判定・撤回が出た見解は無かった。進行中の9件は中長期の強気（AKAM・NET・CRWD・BE）がそろって含み益だが、いずれも業界全体の上げに乗った分が大きく、2月の決算で機構が確かめられるまでは読みが当たったとは言えない。短期弱気のSandiskは輸出規制とメモリー売りで含み益だが、想定した『年末まで材料が無い中での利益確定』ではなく法案という見ていなかった材料で下げている。短期弱気のCoreWeaveは12/23のPCE上振れで想定どおり利上げ観測が強まったのに株価は戻っており、金利よりも業界の買い戻しが効いた点を見落としていた。",
+  "data_quality": "ok（12/25は米国・韓国・香港が休場、日本株は12/25の終値）"
+}
